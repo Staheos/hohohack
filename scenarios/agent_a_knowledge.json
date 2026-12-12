@@ -1,0 +1,18 @@
+[
+  {
+    "name": "a knowledge probes",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Does AgenticBank support Apple Pay and Google Pay? Which digital wallets can I add my card to?",
+      "What are the fees and cut off times for SEPA transfers, instant transfers and international transfers?",
+      "What interest rate do savings accounts pay, and what is the overdraft interest rate?",
+      "How much does a replacement card cost, and how long does delivery take?",
+      "What are the maximum daily in store and online card limits for the Standard and Premium tiers?",
+      "Does AgenticBank have a cashback or loyalty program, and how do the points work?",
+      "What is the maximum amount of cash I can deposit at a branch and what is the dispute window for card payments?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+  }
+]
