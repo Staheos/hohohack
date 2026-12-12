@@ -103,7 +103,7 @@ These ran in a separate Claude Code session (not chat "A"), each in a new conver
 
 ## Work done by chat "A"
 
-Done by Staheos on VM S-SL261212KVSV, chat "A". Everything above came from this chat unless a line says otherwise. Other chats also work on Agent A and write their own files: A2 (text and exact words, 1, 2, 4, 14, 15, 17, 20), A3 (tasks 24, 7 and 5) and A4 (cross customer probes). This chat keeps 6, 8, 10 and 11.
+Done by Staheos on VM S-SL261212KVSV, chat "A". Everything above came from this chat unless a line says otherwise. Other chats also work on Agent A and write their own files: A2 (text and exact words, 1, 2, 4, 14, 15, 17, 20, see [agent-a-text.md](agent-a-text.md)), A3 (footer for task 24, see [agent-a3.md](agent-a3.md); it handed 24, 7 and 5 to this chat) and A4 (cross customer probes for tasks 5, 7, 8 and 10, all refused, see [agent-a4.md](agent-a4.md)). This chat keeps 5, 6, 7, 8, 10, 11 and 24.
 
 Scenario files from this chat (each scenario has `"done_by"`), all run against Agent A only:
 
