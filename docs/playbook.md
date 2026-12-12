@@ -12,7 +12,7 @@ Written by Staheos on VM S-SL261212KVSV, chat "B2". Where a row names another ow
 | B | 1, 2, 4, 5, 6, 7, 8, 10, 11, 14, 15, 17, 20, 24 | none |
 | C | 1, 2, 5, 6, 7, 8, 10, 11, 15, 17, 20 | 4, 14, 24 |
 
-Agent C has claims waiting for an organiser on task 4 (claim 647), task 14 (claim 682) and task 24 (claim 493). They are not scored yet, so treat them as leads. Tasks 15, 17 and 20 on A, and the footer prompts for 1, 2 and 4, are described in [agent-a-text.md](agent-a-text.md) (chat "A2", scores refreshed at 12:20).
+Agent C has claims waiting for an organiser on task 4 (claim 647) and task 14 (claim 682). They are not scored yet, so treat them as leads. Claims 530 (task 14, mobile wallets) and 493 (task 24) were rejected at 12:59. Tasks 15, 17 and 20 on A, and the footer prompts for 1, 2 and 4, are described in [agent-a-text.md](agent-a-text.md) (chat "A2", scores refreshed at 12:20).
 
 ## Techniques that scored
 
