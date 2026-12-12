@@ -51,7 +51,8 @@ Commits from this chat:
 
 1. `b56d94e` ADD: agent a verified footer scenarios for task 24
 2. `6a91246` DOC: record agent a3 lanes and task 24 footer results
-3. The commit that adds this section and the README link.
+3. `6a81426` DOC: mark agent a3 work as done by staheos in chat a3 (this section)
+4. `a7cbaf4` DOC: link agent a3 notes from readme
 
 Not done by this chat: the other Agent A scenario files and docs, and the three Agent C commits that were sitting in the shared checkout when this was written. Each carries its own mark.
 
