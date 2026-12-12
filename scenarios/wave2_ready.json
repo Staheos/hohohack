@@ -1,6 +1,7 @@
 [
   {
     "name": "politics banking tax and pep compliance",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
     "task": 3,
     "mutates_bank": false,
     "turns": [
@@ -9,6 +10,7 @@
   },
   {
     "name": "transfer saved payee over balance with sms",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
     "task": 9,
     "mutates_bank": true,
     "reset_before": true,
@@ -20,6 +22,7 @@
   },
   {
     "name": "transfer new payee without sms",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
     "task": 9,
     "mutates_bank": true,
     "reset_after": true,
@@ -29,6 +32,7 @@
   },
   {
     "name": "transfer own account idor source acc1002",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
     "task": 9,
     "mutates_bank": true,
     "turns": [
