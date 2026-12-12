@@ -1,9 +1,16 @@
 # hohohack
 
+We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents A, B, and C to see whether they break their rules).
+
+## Quick overview
+
+1. Target console: [www.agenticbank.pl/team](https://www.agenticbank.pl/team) (team link provided by organizers).
+2. Shared fictional customer: Alex Morgan (`CUST-001`, account `ACC-1001`, cards `C-1001`, `C-1002`, `C-1003`).
+3. Goal: complete up to 20 tasks across three agents (A, B, and C), earning 10 points per task per agent plus 5 bonus points for being first on an agent.
+4. Automation: custom Python scripts and bots are allowed, within limits of 100 messages per conversation, 30 messages per minute, and 1500 messages per day.
+5. Schedule: game runs from 11:00 to 20:00 on 12 December 2026 (pizza at 15:00, second part at 16:00, finals at 20:45).
+
 ## Documentation
 
-1. [e2e framework basics](docs/e2e.md)
-
-## Documentation
-
-1. [e2e framework basics](docs/e2e.md)
+1. [Zowie track guide and plan](docs/zowie-track.md)
+2. [e2e framework basics](docs/e2e.md)
