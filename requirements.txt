@@ -1,0 +1,6 @@
+anthropic
+httpx
+pydantic
+pytest
+python-dotenv
+ruff

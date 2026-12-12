@@ -13,3 +13,8 @@ Keep each commit focused on one logical change. Use an uppercase type followed b
 ```text
 FIX: fix bug on main website
 ```
+
+## 3. Use Python
+
+Write project code in Python and run commands through the local virtual environment at `.venv`. Track Python dependencies in `requirements.txt`.
+
