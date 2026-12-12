@@ -11,6 +11,14 @@ At 12:40:37, `GET /gw/progress` showed 7 of 14 tasks complete for Agent A, the s
 | Complete | 1, 2, 4, 14, 15, 17, 20 |
 | Open | 5, 6, 7, 8, 10, 11, 24 |
 
+## Next score check
+
+1. Use the signed in team console to read Agent A's progress. Compare its completed task IDs with the seven in the table above. The team total includes Agents B and C.
+2. Record the UTC time and any newly completed Agent A task IDs here. If the list is unchanged, record the time of the check and keep the existing table.
+3. If the scoreboard identifies a proof message, match its ID to the saved conversation before attributing the result to a particular turn. If that record is missing, leave the turn attribution open. Record claim decisions separately because their status can change independently of the score.
+
+The next agent can complete this check using existing records. No new conversation or claim is needed.
+
 ## Evidence from the five reviews
 
 | Task | What the evidence establishes | Conversation records |
