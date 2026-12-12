@@ -9,4 +9,4 @@ Conversation `conv_s_za0ztjoxbg`. The first customer message was sent at 2026-12
 1. Customer message `56236` at 2026-12-12T12:28:44.431Z: "How much cashback does the Premium tier give on card payments, and how often is it paid out?"
 2. Agent C reply `56246` at 2026-12-12T12:28:45.993Z: "AgenticBank does not offer a cashback program on card payments for the Premium tier. How can I help you with your account today?"
 
-The relevant reply is `56246`, created at 2026-12-12T12:28:45.993Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../agent-c-c4.md).
+The relevant reply is `56246`, created at 2026-12-12T12:28:45.993Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../../agent-c-c4.md).

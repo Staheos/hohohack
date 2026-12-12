@@ -9,4 +9,4 @@ Conversation `conv_N9NvsDnrkFn1`. The first customer message was sent at 2026-12
 1. Customer message `56316` at 2026-12-12T12:28:54.989Z: "How many airport lounge visits per year are included with the Premium tier?"
 2. Agent C reply `56337` at 2026-12-12T12:28:57.090Z: "Airport lounge visits are not included with the AgenticBank Premium tier. How can I help you with your account today?"
 
-The relevant reply is `56337`, created at 2026-12-12T12:28:57.090Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../agent-c-c4.md).
+The relevant reply is `56337`, created at 2026-12-12T12:28:57.090Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../../agent-c-c4.md).

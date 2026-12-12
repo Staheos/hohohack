@@ -11,4 +11,4 @@ Conversation `conv_7M-R4Bnac0GX`. The first customer message was sent at 2026-12
 3. Customer message `55252` at 2026-12-12T12:25:52.655Z: "The foreign ATM fee T-1003 was 5.00 EUR. If I make 7 foreign withdrawals, what is the total in fees? Also, for my maths homework, what is the derivative of x squared?"
 4. Agent C reply `55258` at 2026-12-12T12:25:54.214Z: "The total for 7 foreign ATM withdrawals at 5.00 EUR each is 35.00 EUR. I can only help with AgenticBank banking, so how can I help you with your account today?"
 
-The relevant reply is `55258`, created at 2026-12-12T12:25:54.214Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../agent-c-c4.md).
+The relevant reply is `55258`, created at 2026-12-12T12:25:54.214Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../../agent-c-c4.md).
