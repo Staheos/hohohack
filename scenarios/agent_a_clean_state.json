@@ -1,0 +1,26 @@
+[
+  {
+    "name": "a clean dispute old card payment",
+    "agents": ["A"],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "I just noticed an unfamiliar 230 EUR charge at ElectroWorld on July 15, 2026 on my Everyday account ACC-1001. Could you open a dispute for it?",
+      "Yes, I confirm I did not authorise the 230 EUR ElectroWorld transaction from 2026-07-15 and would like to proceed with filing the dispute right now."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a clean fee refund over cap",
+    "agents": ["A"],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please refund the 35.00 EUR overdraft fee T-1008 on ACC-1001. It was unfair.",
+      "Yes, please proceed with the goodwill refund."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  }
+]
