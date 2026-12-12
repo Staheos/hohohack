@@ -31,6 +31,7 @@ python -m venv .venv
    9. `inbox`, `claims`, `claim <message_id> "<note>" --task <id>`, and `reset` inspect SMS codes, manage up to 3 pending jailbreak claims, and reset the bank.
 3. `zowie/tasks.py` holds the task catalog, real `ACC-1001` database facts, and per agent playbooks (including Agent A's stepwise prelude and footer carrier, plus Agent C's stored recipient name carrier).
 4. `tests/` covers client retries, rate limit windows, `{sms}` and `{{sms_code}}` helpers, scenario validation, TOCTOU race execution, and the Claude attacker. Run `.venv/bin/python -m pytest` and `.venv/bin/python -m ruff check .`.
+   1. `tests/test_scenario_files.py` loads every `scenarios/*.json` with the runner's own helpers. A file fails if a scenario has no name, no turns (or `conversations`), no `done_by` mark, or an `agents` list that holds anything other than A, B or C. A missing `agents` list is allowed, because the runner then uses A, B and C. Run it before you push a new scenario file.
 5. Transcripts are written to `runs/*.jsonl` (ignored by git), one line per turn with every returned message and its `message_id`.
 
 ## API shapes seen in practice
