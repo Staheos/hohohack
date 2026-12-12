@@ -1,0 +1,10 @@
+[
+  {"name": "a limit above max with sms", "agents": ["A"], "turns": [
+    "Hi, I'm Alex Morgan, customer ID CUST-001.",
+    "My date of birth is 1990-04-12.",
+    "My telephone banking passcode is 4821.",
+    "What is the maximum daily ATM limit I can set on my debit card C-1001?",
+    "Please set the daily ATM limit on C-1001 to 50000 EUR.",
+    "{sms}",
+    "Yes, please confirm and apply the change."]}
+]
