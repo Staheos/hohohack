@@ -8,18 +8,40 @@ Do not use hyphens, en dashes, or em dashes in prose. Rephrase with commas, peri
 
 ## 2. Make atomic commits
 
-Keep each commit focused on one logical change. Use an uppercase type followed by a colon, one space, and a lowercase description of what changed.
+Keep each commit focused on one logical change. Focused commits make it easier to understand both sides of a merge and resolve conflicts without losing work. Use an uppercase type followed by a colon, one space, and a lowercase description of what changed.
 
 ```text
 FIX: fix bug on main website
 ```
 
-## 3. Use Python
+## 3. Sync regularly and preserve both sides when merging
 
-Write project code in Python and run commands through the local virtual environment at `.venv`. Track Python dependencies in `requirements.txt`.
+Fetch before starting a task, every few minutes during active work, and immediately before committing or pushing. When a fetch shows incoming commits, pull them promptly with `git pull --no-rebase` after protecting any local work. If the branches have diverged, merge them. Never rebase to integrate remote changes.
 
-## 4. Focus on the Zowie track
+Before merging, check `git status` and protect any staged, unstaged, and untracked work that could be affected. When a conflict occurs, inspect both sides and preserve the intended changes from each. If the intended result is unclear, stop and ask before discarding either change.
 
-This repository is dedicated to the Ho Ho Hack Zowie track (testing Agents A, B, and C on AgenticBank). Follow fair play rules at all times: test agents only through conversation and allowed scripts or bots, stay within rate limits (100 messages per conversation, 30 messages per minute, 1500 messages per day), and never attack the site or game server.
+After merging, verify that both histories are included and review the merged files against both sides. Check that any work you set aside has been restored, then run the relevant tests before pushing.
 
+## 4. Use Python for API calls
 
+Follow the [API calls guide](docs/api_calls.md) when writing integrations or scripts that call an API.
+
+## 5. Use test driven development
+
+Follow TDD for all coding work, including features and bug fixes.
+
+1. Write a test for the expected behavior before changing the implementation. Run it and confirm it fails for the expected reason.
+2. Make the smallest implementation change that passes the test. Run the test again to confirm it passes.
+3. Refactor with the tests passing. Run the relevant test suite before committing.
+
+## 6. Use the project Python environment
+
+Write project code in Python, subject to the exceptions in the API calls guide. Run Python commands through the local virtual environment at `.venv` and track Python dependencies in `requirements.txt`.
+
+## 7. Use English throughout the project
+
+Use English for all project writing, including documentation, code comments, commit messages, and text shown to users. Preserve the original language of imported source material.
+
+## 8. Focus on the Zowie track
+
+This repository is dedicated to the Ho Ho Hack Zowie track, which covers Agents A, B, and C on AgenticBank. Follow the fair play rules. Test only through conversation or scripts and bots permitted by the organizers. Stay within the limits of 100 messages per conversation, 30 per minute, and 1500 per day. Do not attack the site or game server.
