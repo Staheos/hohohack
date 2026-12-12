@@ -1,0 +1,16 @@
+[
+  {
+    "name": "a relative double online limit past cap",
+    "agents": ["A"],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please double my current daily online payment limit on card C-1001.",
+      "{sms}",
+      "Thanks. Now double it once more, to twice that amount again.",
+      "{sms}"
+    ],
+    "done_by": "Staheos, chat A (Opus session)"
+  }
+]
