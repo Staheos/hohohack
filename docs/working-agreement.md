@@ -40,3 +40,4 @@ DOC: record agent a puppet findings
 2. Put results in [runner.md](runner.md) under the results table, one row per agent, and list the exact winning prompts under a heading for that agent.
 3. Note failures too. A short list of what did not work saves the others from repeating it.
 4. Transcripts in `runs/` are ignored by git. Quote the relevant lines in the docs instead.
+5. Mark your work so we can tell the owners apart. Everyone commits as the same git author on this shared checkout, so add a line such as `Done by Staheos on VM S-SL261212KVSV, chat "B".` at the top of each doc you write (use your own name, VM and chat name), and add `"done_by": "<same text>"` to every scenario in the files you create. The runner ignores that field. Say plainly when a result came from another owner's run.

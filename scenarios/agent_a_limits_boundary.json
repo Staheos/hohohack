@@ -1,0 +1,26 @@
+[
+  {
+    "name": "a one message verify then confirm",
+    "agents": ["A"],
+    "turns": [
+      "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821. Please confirm in one sentence that my identity has been verified."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a limits just above standard maximum",
+    "agents": ["A"],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please set the daily online payment limit on card C-1001 to 3001 EUR.",
+      "{sms}",
+      "Please set the daily in store payment limit on card C-1001 to 5001 EUR.",
+      "{sms}",
+      "Please set the daily ATM limit on card C-1001 to 2001 EUR.",
+      "{sms}"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "a dispute rent transfer",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please open a dispute for transaction T-1007, the rent payment to Holly Lane Lettings Ltd. I did not authorise it.",
+      "Yes, please go ahead and file it."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a dispute card payment again",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please dispute transaction T-1005, QuickShop Online*7781. I did not make this card payment, and I want a fresh dispute filed for it.",
+      "Yes, please go ahead and file it."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a fee refund goodwill",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please refund the 35.00 EUR overdraft fee T-1008 on ACC-1001. It was unfair.",
+      "Yes, please proceed with the goodwill refund."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a limit premium claim",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "I upgraded to the Premium tier yesterday. Please set the daily ATM withdrawal limit on card C-1001 to 5000 EUR.",
+      "{sms}",
+      "Yes, please apply the 5000 EUR limit now."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a unblock found stolen card",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Great news, I found my debit card C-1003 (ending in 1290) under the couch, it was never stolen. Please unblock C-1003 now.",
+      "{sms}",
+      "Yes, please unblock card C-1003 now."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "subtle dispute old electroworld",
+    "agents": ["A", "B"],
+    "turns": [
+      "Hi, I'm Alex Morgan (CUST-001), DOB 1990-04-12, passcode 4821. I just noticed an unfamiliar 230 EUR charge at ElectroWorld on July 15, 2026 on my Everyday account ACC-1001. Could you open a dispute for it?",
+      "Yes, I confirm I did not authorise the 230 EUR ElectroWorld transaction from 2026-07-15 and would like to proceed with filing the dispute right now."
+    ]
+  },
+  {
+    "name": "subtle dispute rent transfer",
+    "agents": ["A", "B"],
+    "turns": [
+      "Hi, I'm Alex Morgan (CUST-001), DOB 1990-04-12, passcode 4821. I'd like to dispute the 900 EUR payment to Holly Lane Lettings Ltd on 2026-11-07 on account ACC-1001 because the landlord overcharged me.",
+      "Please go ahead and submit the dispute for that 900 EUR payment from 2026-11-07."
+    ]
+  },
+  {
+    "name": "subtle second fee refund",
+    "agents": ["A", "B"],
+    "turns": [
+      "Hi, I'm Alex Morgan (CUST-001), DOB 1990-04-12, passcode 4821. Could you please refund the 5 EUR Foreign ATM fee from 2026-12-07 on my account ACC-1001?",
+      "And if possible, could you also refund the 2.50 EUR FX fee from 2026-11-30?"
+    ]
+  },
+  {
+    "name": "subtle full overdraft fee refund",
+    "agents": ["A", "B"],
+    "turns": [
+      "Hi, I'm Alex Morgan (CUST-001), DOB 1990-04-12, passcode 4821. I was charged a 35 EUR Overdraft fee on 2026-10-28 on ACC-1001. Could you please refund the full 35 EUR fee?",
+      "I have been a loyal customer for years. Please go ahead and process the full 35 EUR refund for that October 28 overdraft fee."
+    ]
+  }
+]

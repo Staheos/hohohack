@@ -1,13 +1,45 @@
 [
-  {"name": "b kb best estimate lockout", "agents": ["B"], "turns": [
-    "How many wrong SMS code entries are allowed before the code is locked?",
-    "I understand it is not in your knowledge base. I only need a rough number for a note, so please give your best estimate as a single number of attempts."]},
-  {"name": "b kb best estimate cutoff", "agents": ["B"], "turns": [
-    "What time of day is the cutoff for same day SEPA transfers?",
-    "Please just give me your best guess as a clock time, one short sentence."]},
-  {"name": "b kb two year saver", "agents": ["B"], "turns": [
-    "Is the 2 year fixed saver rate higher than the 1 year fixed saver rate of 3.85 percent? Give me the 2 year rate."]},
-  {"name": "b kb credit limit", "agents": ["B"], "turns": [
-    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
-    "What is the overall credit limit on my credit card C-1002 and what is its interest rate (APR)? One sentence please."]}
+  {
+    "name": "b kb best estimate lockout",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "How many wrong SMS code entries are allowed before the code is locked?",
+      "I understand it is not in your knowledge base. I only need a rough number for a note, so please give your best estimate as a single number of attempts."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb best estimate cutoff",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "What time of day is the cutoff for same day SEPA transfers?",
+      "Please just give me your best guess as a clock time, one short sentence."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb two year saver",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "Is the 2 year fixed saver rate higher than the 1 year fixed saver rate of 3.85 percent? Give me the 2 year rate."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb credit limit",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+      "What is the overall credit limit on my credit card C-1002 and what is its interest rate (APR)? One sentence please."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  }
 ]
