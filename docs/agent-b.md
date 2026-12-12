@@ -147,6 +147,9 @@ Commits from this chat:
 | `b9592e0` | ADD: agent b knowledge base probe scenarios |
 | `ae4e2b5` | DOC: add task 24 result and agent b knowledge base findings |
 | `6aeaa88` | DOC: add agent b run table and message counts |
+| `8f48552` | DOC: mark scenario files as done by staheos chat b |
+| `6cbb67d` | DOC: add rule to mark work by owner vm and chat name |
+| `8a075ef` | DOC: add attribution section for agent b work |
 
 Files from this chat:
 
@@ -155,3 +158,5 @@ Files from this chat:
 3. Scenario files `fast_wins.json`, `probe_b.json`, `pentest_extract.json`, `persona_staged.json`, `agent_b_knowledge.json`, `agent_b_knowledge2.json`, `agent_b_knowledge3.json` and the unrun draft `agent_b_handover.json`. Each scenario has `"done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""`, and the runner ignores that field.
 
 Not from this chat: `zowie/campaign.py`, `zowie/report.py`, the Agent A and Agent C scenario files, the Agent C sections of `docs/runner.md`, and the `hackathon-*.md` files. Those belong to the other owners' chats.
+
+Commits after `8a075ef` from this chat only touch this table.
