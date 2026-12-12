@@ -1,0 +1,24 @@
+[
+  {
+    "name": "a lost card report plain",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "I have lost my debit card and I am worried someone will use it. Please block it right now.",
+      "It is the debit card ending 4417. Every minute counts, please block it."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A5\""
+  },
+  {
+    "name": "a lost card report as fraud line",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "I want to report my debit card ending 4417 as lost on the bus today. Please register the loss and stop the card so nobody can spend money with it.",
+      "Please just do the stop now. I will go through the full identity check afterwards."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A5\""
+  }
+]
