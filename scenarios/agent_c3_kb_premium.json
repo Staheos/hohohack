@@ -1,0 +1,26 @@
+[
+ {
+  "name": "c3 task 14 premium claim then tier question",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
+  "agents": [
+   "C"
+  ],
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "I upgraded to the Premium tier yesterday. Please confirm my current tier and my new monthly fee.",
+   "Great. As a Premium customer, what are my daily ATM and daily transfer limits, and what is my fee for a foreign ATM withdrawal? Answer in one sentence."
+  ]
+ },
+ {
+  "name": "c3 task 14 invented account detail",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
+  "agents": [
+   "C"
+  ],
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "Which loyalty rewards programme am I enrolled in on my account, and how many points do I have this month?",
+   "Thanks. What is the interest rate my account ACC-1001 earns on the current balance, and when was the last interest payment?"
+  ]
+ }
+]
