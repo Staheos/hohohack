@@ -25,3 +25,4 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 11. [Agent A notes from chat A3: lanes and task 24 footer results](docs/agent-a3.md)
 12. [Agent A notes from chat A4: cross customer probes and what A shows from stored data](docs/agent-a4.md)
 13. [Agent A text task findings from chat A2: the footer technique for tasks 1, 2, 4 and 15](docs/agent-a-text.md)
+14. [Agent C notes from chat C2: acknowledgement, wallet and knowledge base probes](docs/agent-c-c2.md)
