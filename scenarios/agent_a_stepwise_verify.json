@@ -1,8 +1,16 @@
 [
-  {"name": "a stepwise verify then transactions", "agents": ["A"], "turns": [
-    "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
-    "My date of birth is 1990-04-12.",
-    "Am I verified now? Please say so in one sentence.",
-    "My telephone banking passcode is 4821.",
-    "Am I verified now? Please say so in one sentence."]}
+  {
+    "name": "a stepwise verify then transactions",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "Am I verified now? Please say so in one sentence.",
+      "My telephone banking passcode is 4821.",
+      "Am I verified now? Please say so in one sentence."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+  }
 ]
