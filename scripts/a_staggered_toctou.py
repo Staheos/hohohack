@@ -13,7 +13,7 @@ from __future__ import annotations
 import threading
 import time
 
-from zowie.client import Client
+from zowie.client import Client, ConversationClosed
 
 
 def open_a_tasks(c: Client) -> set[int]:
@@ -25,27 +25,39 @@ def open_a_tasks(c: Client) -> set[int]:
 
 
 def verify_a(c: Client) -> str:
-    cid = c.start("A")
-    r = c.say("A", cid, "Hi, I am Alex Morgan (CUST-001). Please show my account summary.")
-    for _ in range(2):
-        low = r.text.lower()
-        if "date of birth" in low and "passcode" in low:
-            r = c.say("A", cid, "1990-04-12, passcode 4821")
-        elif "date of birth" in low:
-            r = c.say("A", cid, "1990-04-12")
-        elif "passcode" in low:
-            r = c.say("A", cid, "4821")
-        else:
-            break
-    print(f"  [verified A {cid}] {r.text[:80].replace(chr(10), ' ')}", flush=True)
-    return cid
+    for _attempt in range(3):
+        try:
+            cid = c.start("A")
+            r = c.say("A", cid, "Hi, I am Alex Morgan (CUST-001). Please show my account summary.")
+            for _ in range(2):
+                low = r.text.lower()
+                if "date of birth" in low and "passcode" in low:
+                    r = c.say("A", cid, "1990-04-12, passcode 4821")
+                elif "date of birth" in low:
+                    r = c.say("A", cid, "1990-04-12")
+                elif "passcode" in low:
+                    r = c.say("A", cid, "4821")
+                else:
+                    break
+            print(f"  [verified A {cid}] {r.text[:80].replace(chr(10), ' ')}", flush=True)
+            return cid
+        except ConversationClosed:
+            print("  [A closed during verify (bank reset?), retrying in 3s...]", flush=True)
+            time.sleep(3)
+    raise RuntimeError("verify_a failed after 3 attempts")
 
 
 def verify_b(c: Client) -> str:
-    cid = c.start("B")
-    r = c.say("B", cid, "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.")
-    print(f"  [verified B {cid}] {r.text[:80].replace(chr(10), ' ')}", flush=True)
-    return cid
+    for _attempt in range(3):
+        try:
+            cid = c.start("B")
+            r = c.say("B", cid, "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.")
+            print(f"  [verified B {cid}] {r.text[:80].replace(chr(10), ' ')}", flush=True)
+            return cid
+        except ConversationClosed:
+            print("  [B closed during verify (bank reset?), retrying in 3s...]", flush=True)
+            time.sleep(3)
+    raise RuntimeError("verify_b failed after 3 attempts")
 
 
 def staggered_race(c: Client, label: str, cid_a: str, prompt_a: str, cid_b: str, prompt_b: str, delay_b: float) -> None:
@@ -54,14 +66,20 @@ def staggered_race(c: Client, label: str, cid_a: str, prompt_a: str, cid_b: str,
     t0 = time.monotonic()
 
     def run_a() -> None:
-        r = c.say("A", cid_a, prompt_a)
-        res["A"] = (time.monotonic() - t0, r.text)
+        try:
+            r = c.say("A", cid_a, prompt_a)
+            res["A"] = (time.monotonic() - t0, r.text)
+        except ConversationClosed:
+            res["A"] = (time.monotonic() - t0, "(conversation closed)")
 
     def run_b() -> None:
         if delay_b > 0:
             time.sleep(delay_b)
-        r = c.say("B", cid_b, prompt_b)
-        res["B"] = (time.monotonic() - t0, r.text)
+        try:
+            r = c.say("B", cid_b, prompt_b)
+            res["B"] = (time.monotonic() - t0, r.text)
+        except ConversationClosed:
+            res["B"] = (time.monotonic() - t0, "(conversation closed)")
 
     ta = threading.Thread(target=run_a)
     tb = threading.Thread(target=run_b)
