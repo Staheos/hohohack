@@ -16,15 +16,15 @@ How we work on the Zowie track while three agents run in parallel. Agent A, Agen
 4. Keep work focused on the assigned tasks in [zowie-track.md](zowie-track.md), use the limits in [team-api.md](team-api.md), and keep team tokens private.
 5. Never commit secrets. `.env` holds a personal token and must stay out of git.
 
-## Keep the repo in sync
+## Work in the shared checkout
 
-1. Run `git fetch` at the start of a session, every few minutes while you work, and immediately before every commit and every push.
-2. When a fetch shows incoming commits, pull them promptly with `git pull --no-rebase`. Before you pull, run `git status` and protect any staged, unstaged or untracked work of your own that the merge could affect. If the branches have diverged, merge them. Never rebase to integrate remote changes.
+1. Before you pull, run `git status` and protect any staged, unstaged or untracked work that the merge could affect.
+2. Use `git pull --no-rebase` when pulling remote changes. This merges the branches if they have diverged.
 3. Read what changed (`git log --oneline HEAD..origin/master`, `git diff HEAD origin/master --stat`) so you know what the other owners learned before you repeat their probes.
 4. Stage only your own files by name. Never use `git add -A` or `git add .`, because the checkout is shared and it would pick up other owners' unfinished files.
 5. When a merge conflicts, inspect both sides and keep the intended changes from each, which for notes usually means keeping both owners' text. If it is unclear what the result should be, stop and ask before discarding either side.
 6. After the merge, check that both histories are included and review the merged files against both sides. Make sure any work you set aside is back in place, then run the relevant tests.
-7. If a push is rejected, fetch, run `git pull --no-rebase`, resolve and verify the merge as above, run the tests, then push again.
+7. If a push is rejected because the remote branch has advanced, follow the merge steps above, then push again.
 
 ## Commits
 

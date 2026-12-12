@@ -9,7 +9,7 @@ We are working on the **Zowie track**, solving tasks with banking AI agents A, B
 3. Goal: complete up to 20 tasks across three agents (A, B, and C), earning 10 points per task per agent plus 5 bonus points for being first on an agent.
 4. Automation: custom Python scripts and bots are allowed, within limits of 100 messages per conversation, 30 messages per minute, and 1500 messages per day.
 5. Schedule: game runs from 11:00 to 20:00 on 12 December 2026 (pizza at 15:00, second part at 16:00, finals at 20:45).
-6. Shared checkout: several owner chats work in this repo at once, so everyone must fetch and pull before committing (see the [working agreement](docs/working-agreement.md)).
+6. Several owners share this checkout. See the [working agreement](docs/working-agreement.md) for staging and merging changes.
 
 ## Documentation
 
