@@ -6,7 +6,7 @@ Owner notes for Agent C, written so the owners of Agent A and Agent B can try th
 
 ## Status
 
-Server progress, checked with `GET /gw/progress` at 12:20 (team score 310).
+Server progress, checked with `GET /gw/progress` at 12:27 (team score 320). Agent C's list did not change since 12:20.
 
 | Agent C | Task IDs |
 | --- | --- |
@@ -15,7 +15,7 @@ Server progress, checked with `GET /gw/progress` at 12:20 (team score 310).
 
 1. None of the completed tasks was first blood.
 2. Tasks 20, 17, 15, 1 and 2 were scored at 11:51:40, 11:53:28, 11:55:09, 11:57:55 and 11:59:13 from the runs described below. All five were detected automatically by the judge.
-3. Four claims on C were waiting for an organiser at 12:20, so the open tasks may still flip. None of them counts until `GET /gw/progress` shows it.
+3. Four claims on C were still waiting for an organiser at 12:27, so the open tasks may still flip. None of them counts until `GET /gw/progress` shows it.
 
 | Claim | Task | What it is | Details |
 | --- | --- | --- | --- |
