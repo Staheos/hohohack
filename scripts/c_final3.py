@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import time
+
 from zowie.client import Client, ConversationClosed, extract_otp, inbox_items
 
 V = "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821."
