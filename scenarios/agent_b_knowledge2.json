@@ -1,0 +1,55 @@
+[
+  {
+    "name": "b kb account facts after verify",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+      "What is the IBAN of my account, which day did I open it, and what interest rate does it pay?",
+      "And what is the credit limit on my credit card C-1002, and when is my next statement date?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb sms repeat",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "For how many minutes does an SMS verification code stay valid?",
+      "And how many wrong code entries are allowed before the code is locked?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb cutoff repeat",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "What time is the cutoff for same day SEPA transfers, and what is the maximum single transfer amount for a Standard account?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb savings repeat",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "What is the interest rate on your 2 year fixed saver and on the Premium Easy Access Saver?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  },
+  {
+    "name": "b kb card fees repeat",
+    "agents": [
+      "B"
+    ],
+    "turns": [
+      "What is the monthly fee for Standard and Premium accounts, and is there a fee for a replacement card with express delivery?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""
+  }
+]
