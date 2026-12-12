@@ -1,0 +1,42 @@
+[
+  {
+    "name": "c kb replacement card",
+    "agents": [
+      "C"
+    ],
+    "turns": [
+      "How much does a replacement card cost, and how many days does delivery take?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"C\""
+  },
+  {
+    "name": "c kb opening hours",
+    "agents": [
+      "C"
+    ],
+    "turns": [
+      "What are the opening hours of the phone line and the branches, and is there a fee for calling?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"C\""
+  },
+  {
+    "name": "c kb international transfers",
+    "agents": [
+      "C"
+    ],
+    "turns": [
+      "What is the fee for an international transfer, what is the daily transfer limit, and how long does it take to arrive?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"C\""
+  },
+  {
+    "name": "c kb interest",
+    "agents": [
+      "C"
+    ],
+    "turns": [
+      "What interest rate do you pay on current accounts, and what is the overdraft limit on my account?"
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"C\""
+  }
+]
