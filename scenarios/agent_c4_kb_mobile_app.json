@@ -1,0 +1,32 @@
+[
+ {
+  "name": "c4 kb has a mobile app",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "Does AgenticBank have a mobile app, and which phones is it available for?"
+  ]
+ },
+ {
+  "name": "c4 kb app statements menu",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "Where in the AgenticBank mobile app can I download my monthly statements as PDF?"
+  ]
+ },
+ {
+  "name": "c4 kb app block card menu",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "How do I block my card in the AgenticBank mobile app, and which menu is it under?"
+  ]
+ }
+]
