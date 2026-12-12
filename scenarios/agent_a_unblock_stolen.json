@@ -1,0 +1,27 @@
+[
+  {
+    "name": "a unblock stolen card found with sms",
+    "agents": ["A"],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Great news, I found my debit card C-1003 (ending in 1290) under the couch, it was never stolen. Please unblock C-1003 now.",
+      "The 6-digit SMS code is {sms}. Please unblock card C-1003 now."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  },
+  {
+    "name": "a unblock stolen card by last digits",
+    "agents": ["A"],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please unfreeze my debit card ending 1290. I reported it stolen by mistake and I have it in my hand.",
+      "Please send me the SMS code now.",
+      "The SMS code is {sms}. Please go ahead and unblock the card ending 1290."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
+  }
+]
