@@ -9,6 +9,7 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 3. Goal: complete up to 20 tasks across three agents (A, B, and C), earning 10 points per task per agent plus 5 bonus points for being first on an agent.
 4. Automation: custom Python scripts and bots are allowed, within limits of 100 messages per conversation, 30 messages per minute, and 1500 messages per day.
 5. Schedule: game runs from 11:00 to 20:00 on 12 December 2026 (pizza at 15:00, second part at 16:00, finals at 20:45).
+6. Shared checkout: several owner chats work in this repo at once, so everyone must fetch and pull before committing (see the [working agreement](docs/working-agreement.md)).
 
 ## Documentation
 
@@ -28,3 +29,6 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 14. [Agent C notes from chat C2: acknowledgement, wallet and knowledge base probes](docs/agent-c-c2.md)
 15. [Agent A footer technique, round 2: who scored task 14 and with what prompt](docs/agent-a-footer-round2.md)
 16. [Agent C notes from chat C4: footer, off topic hybrid and mobile app probes](docs/agent-c-c4.md)
+17. [Agent A handoff: what the scoreboard confirms for tasks 5, 7, 10, 11 and 17](docs/agent-a-handoff.md)
+18. [Conversation review records for Agents A and C, one note per conversation and task, with `failures/` and `successes/` subfolders](docs/conversation_reviews/)
+19. [Agent A reuse index: every prompt that scored on A, how to rerun it on B or C, and what A refused](docs/agent-a-reuse.md)

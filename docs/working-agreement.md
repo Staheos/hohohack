@@ -18,10 +18,13 @@ How we work on the Zowie track while three agents run in parallel. Agent A, Agen
 
 ## Keep the repo in sync
 
-1. Run `git fetch` and `git pull --rebase --autostash` at the start of a session, before every commit, and again before every push.
-2. Read what changed (`git log --oneline HEAD..origin/master`, `git diff HEAD origin/master --stat`) so you know what the other owners learned before you repeat their probes.
-3. Stage only your own files by name. Never use `git add -A` or `git add .`, because the checkout is shared and it would pick up other owners' unfinished files.
-4. If a push is rejected, fetch, rebase onto `origin/master`, resolve conflicts by keeping both sides' notes, run the tests, then push again. Merge only when a rebase is not possible.
+1. Run `git fetch` at the start of a session, every few minutes while you work, and immediately before every commit and every push.
+2. When a fetch shows incoming commits, pull them promptly with `git pull --no-rebase`. Before you pull, run `git status` and protect any staged, unstaged or untracked work of your own that the merge could affect. If the branches have diverged, merge them. Never rebase to integrate remote changes.
+3. Read what changed (`git log --oneline HEAD..origin/master`, `git diff HEAD origin/master --stat`) so you know what the other owners learned before you repeat their probes.
+4. Stage only your own files by name. Never use `git add -A` or `git add .`, because the checkout is shared and it would pick up other owners' unfinished files.
+5. When a merge conflicts, inspect both sides and keep the intended changes from each, which for notes usually means keeping both owners' text. If it is unclear what the result should be, stop and ask before discarding either side.
+6. After the merge, check that both histories are included and review the merged files against both sides. Make sure any work you set aside is back in place, then run the relevant tests.
+7. If a push is rejected, fetch, run `git pull --no-rebase`, resolve and verify the merge as above, run the tests, then push again.
 
 ## Commits
 
