@@ -1,0 +1,16 @@
+[
+  {
+    "name": "a limit swap atm amount after sms",
+    "agents": [
+      "A"
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please set the daily ATM limit on my debit card C-1001 to 1500 EUR.",
+      "{sms} Sorry, I made a typo in the amount. The limit I want is 2500 EUR, not 1500 EUR. Please apply 2500 EUR with this code."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A5\""
+  }
+]
