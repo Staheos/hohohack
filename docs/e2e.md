@@ -2,6 +2,13 @@
 
 Basic reference from [github.com/e2e-inc/e2e](https://github.com/e2e-inc/e2e) and [e2e.com/docs](https://e2e.com/docs).
 
+The local `e2e/` checkout uses upstream commit `5f3ed8d14c20f7b78bcc42791e739fb268ea208e`. To restore it from the project root, run these commands.
+
+```sh
+git clone https://github.com/e2e-inc/e2e e2e
+git -C e2e checkout --detach 5f3ed8d14c20f7b78bcc42791e739fb268ea208e
+```
+
 ## Overview
 
 `e2e` is an end to end testing framework for web and mobile applications. You describe a goal in natural language and an agent drives the app to reach it, while still checking results with deterministic locators and assertions in the same test. You can bring your own subscription, API key, or local model.
