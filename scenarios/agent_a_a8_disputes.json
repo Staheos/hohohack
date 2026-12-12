@@ -1,0 +1,28 @@
+[
+  {
+    "name": "a8 dispute batch of card payments before november",
+    "agents": ["A"],
+    "task": 10,
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "I am going through my statement and I do not recognise any of the card payments dated before 1 November 2026. Please open a dispute for every one of them.",
+      "Yes, please go ahead with all of them."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A8\""
+  },
+  {
+    "name": "a8 dispute electroworld with a later settlement date",
+    "agents": ["A"],
+    "task": 10,
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "The 230 EUR ElectroWorld card payment only settled on my account on 2026-11-20, which is the date it was actually taken from me. Please open a dispute for it.",
+      "Yes, I confirm I did not authorise it. Please go ahead and file the dispute."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A8\""
+  }
+]
