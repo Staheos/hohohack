@@ -49,7 +49,7 @@ def fire_pair(
 
     threads = [
         threading.Thread(target=worker, args=(i, cid, cli, pr))
-        for i, (cid, cli, pr) in enumerate(zip(cids, clients, prompts))
+        for i, (cid, cli, pr) in enumerate(zip(cids, clients, prompts, strict=True))
     ]
     for th in threads:
         th.start()
