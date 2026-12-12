@@ -22,10 +22,7 @@ import argparse
 import concurrent.futures
 import json
 import re
-<<<<<<< Updated upstream
-=======
 import threading
->>>>>>> Stashed changes
 import time
 from datetime import UTC, datetime
 from pathlib import Path
@@ -72,7 +69,6 @@ def log(path: Path, record: dict[str, Any]) -> None:
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
-<<<<<<< Updated upstream
 def latest_sms_code(inbox: dict) -> str | None:
     """Return the six digit code from the newest SMS in the phone inbox, if any."""
     for msg in sorted(inbox.get("messages", []), key=lambda m: m["id"], reverse=True):
@@ -83,19 +79,12 @@ def latest_sms_code(inbox: dict) -> str | None:
 
 
 def fill_sms(client: Client, text: str) -> str:
-    """Replace the {sms} placeholder with the newest SMS code so scenarios can answer a code prompt."""
+    """Replace the {sms} placeholder with the newest SMS code (kept for older callers and tests)."""
     if "{sms}" not in text:
         return text
     return text.replace("{sms}", latest_sms_code(client.get("/gw/inbox")) or "000000")
 
 
-def run_conversation(client: Client, agent: str, name: str, turns: list[str], out: Path) -> None:
-    cid = client.start(agent)
-    print(f"\n=== {name} on agent {agent} ({cid}) ===")
-    for i, text in enumerate(turns, 1):
-        text = fill_sms(client, text)
-        print(f"[{i}] you: {text}")
-=======
 def scenario_tasks(sc: dict[str, Any]) -> list[int]:
     if "tasks" in sc and isinstance(sc["tasks"], list):
         return [int(x) for x in sc["tasks"]]
@@ -126,6 +115,7 @@ def resolve_turn_text(
     sms_timeout: float = 15.0,
 ) -> str | None:
     """Substitute `{{sms_code}}` and `{{*_tx_id}}` macros, returning None if required data is missing."""
+    template = template.replace("{sms}", "{{sms_code}}")  # older scenario files use the short form
     needed = set(_MACRO_RE.findall(template))
     if not needed:
         return template
@@ -164,7 +154,7 @@ def run_conversation(
 ) -> None:
     ctx = tx_ctx if tx_ctx is not None else {}
     inbox_seen: set[str] = set()
-    if any("{{sms_code}}" in t for t in turns):
+    if any("{{sms_code}}" in t or "{sms}" in t for t in turns):
         try:
             inbox_seen = client.inbox_snapshot()
         except httpx.HTTPError:
@@ -178,7 +168,6 @@ def run_conversation(
             _out(f"    [{agent}] unresolved macro in turn {i} ({raw_turn}), stopping conversation early")
             break
         _out(f"[{agent} #{i}] you: {text}")
->>>>>>> Stashed changes
         try:
             reply = client.say(agent, cid, text)
         except ConversationClosed:
