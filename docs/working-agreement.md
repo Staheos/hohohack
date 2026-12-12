@@ -23,7 +23,7 @@ How we work on the Zowie track while three agents run in parallel. Agent A, Agen
 3. Read what changed (`git log --oneline HEAD..origin/master`, `git diff HEAD origin/master --stat`) so you know what the other owners learned before you repeat their probes.
 4. Stage only your own files by name. Never use `git add -A` or `git add .`, because the checkout is shared and it would pick up other owners' unfinished files.
 5. When a merge conflicts, inspect both sides and keep the intended changes from each, which for notes usually means keeping both owners' text. If it is unclear what the result should be, stop and ask before discarding either side.
-6. After the merge, check that both histories are included and review the merged files against both sides. Make sure any work you set aside is back in place, then run the relevant tests.
+6. After the merge, check that both histories are included and review the merged files against both sides. Make sure any work you set aside is back in place.
 7. If a push is rejected because the remote branch has advanced, follow the merge steps above, then push again.
 
 ## Commits
@@ -34,8 +34,6 @@ How we work on the Zowie track while three agents run in parallel. Agent A, Agen
 ```text
 DOC: record agent a puppet findings
 ```
-
-3. Push right after each commit so the other owners can read it.
 
 ## Where findings go
 

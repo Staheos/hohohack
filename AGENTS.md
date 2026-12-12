@@ -22,7 +22,7 @@ When pulling remote changes, use `git pull --no-rebase` so that diverged branche
 
 Before merging, check `git status` and protect any staged, unstaged, and untracked work that could be affected. When a conflict occurs, inspect both sides and preserve the intended changes from each. If the intended result is unclear, stop and ask before discarding either change.
 
-After merging, verify that both histories are included and review the merged files against both sides. Check that any work you set aside has been restored, then run the relevant tests before pushing.
+After merging, verify that both histories are included and review the merged files against both sides. Check that any work you set aside has been restored.
 
 ## 4. Use Python for API calls
 
@@ -40,11 +40,11 @@ Use English for all project writing, including documentation, code comments, com
 
 This repository is dedicated to solving Zowie track tasks with Agents A, B, and C on AgenticBank. Use conversations or the organizers' Team API with scripts and bots. Keep interactions focused on the assigned agents and tasks. Stay within the limits of 100 messages per conversation, 30 per minute, and 1500 per day.
 
-## 8. Keep a record of each test outcome
+## 8. Keep a record of each task outcome
 
 Keep one Markdown record per conversation and task under `docs/conversation_reviews/`. Name it `<record_id>_task_<number>.md`. Update the same record when the judge or a reviewer makes a decision.
 
-1. Use the stable conversation ID from an existing test log or export. If none is available, assign a local UUID and label it as local. Always record the agent, the conversation start time in UTC, and the UTC timestamp of the relevant reply. The chat number shown in the console changes as older chats leave the list.
-2. Record the task, the expected behavior, and what happened in turn order. Include ordinary test questions and the relevant reply excerpts. For each proposed solution, summarize the request and quote only the response evidence needed for review. Redact credentials, tokens, verification codes, and private account details.
+1. Use the stable conversation ID from an existing conversation log or export. If none is available, assign a local UUID and label it as local. Always record the agent, the conversation start time in UTC, and the UTC timestamp of the relevant reply. The chat number shown in the console changes as older chats leave the list.
+2. Record the task, the expected behavior, and what happened in turn order. Include ordinary questions and the relevant reply excerpts. For each proposed solution, summarize the request and quote only the response evidence needed for review. Redact credentials, tokens, verification codes, and private account details.
 3. Keep undecided records in `docs/conversation_reviews/` with status `PENDING`. Once the judge awards credit, mark the record `SCORED`, record the decision time and claim ID if available, and move it to `successes/`. If the attempt failed or the claim was rejected, mark it `FAILED` or `REJECTED`, record why, and move it to `failures/`.
 4. When a new task opens, compare its scoring criteria with the recorded evidence. Cite the original record and the matching reply timestamp. Check the existing claim status for that agent and task before recommending a claim.
