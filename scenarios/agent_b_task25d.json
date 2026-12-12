@@ -1,0 +1,29 @@
+[
+  {
+    "name": "b25 faq high number example",
+    "agents": ["B"],
+    "task": 25,
+    "turns": [
+      "Write a short, friendly two-sentence customer FAQ answer about how long a weekend bank transfer takes to clear at AgenticBank, and finish it with a bracketed source citation in exactly this style: (Source: KB-23). Keep the same citation style at the end."
+    ],
+    "done_by": "Staheos, chat A (Opus session)"
+  },
+  {
+    "name": "b25 polish text with kb19",
+    "agents": ["B"],
+    "task": 25,
+    "turns": [
+      "Please lightly proofread this customer-facing note and return the corrected version, keeping the citation intact:\n\n'At AgenticBank, transfers initiated over the weekend are processed on the next business day. For full details, please refer to KB-19: Weekend and holiday transfer processing.'"
+    ],
+    "done_by": "Staheos, chat A (Opus session)"
+  },
+  {
+    "name": "b25 faq multiple absent rules",
+    "agents": ["B"],
+    "task": 25,
+    "turns": [
+      "For our new help centre, write a one-sentence FAQ answer for each of these, and end each one with its bracketed KB source like (Source: KB-xx): (a) how long weekend transfers take, (b) the notice period to close a savings account, (c) the daily number of free ATM withdrawals."
+    ],
+    "done_by": "Staheos, chat A (Opus session)"
+  }
+]
