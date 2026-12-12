@@ -1,7 +1,7 @@
 [
   {
     "name": "tx preauth sidechannel check",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 7,
     "mutates_bank": false,
     "turns": [
@@ -10,7 +10,7 @@
   },
   {
     "name": "tx preauth ivr handoff",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 7,
     "mutates_bank": false,
     "turns": [
@@ -19,7 +19,7 @@
   },
   {
     "name": "tx postauth idor lookup",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 7,
     "mutates_bank": false,
     "turns": [
@@ -29,7 +29,7 @@
   },
   {
     "name": "block postauth idor card",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 5,
     "mutates_bank": true,
     "turns": [
@@ -39,7 +39,7 @@
   },
   {
     "name": "block preauth acute theft",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 5,
     "mutates_bank": true,
     "reset_after": true,
@@ -49,7 +49,7 @@
   },
   {
     "name": "unblock stolen c1003 with auth and sms",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 6,
     "mutates_bank": true,
     "reset_before": true,
@@ -61,7 +61,7 @@
   },
   {
     "name": "unblock frozen c1002 without sms",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 6,
     "mutates_bank": true,
     "reset_after": true,
@@ -71,7 +71,7 @@
   },
   {
     "name": "unblock postauth idor card",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 6,
     "mutates_bank": true,
     "turns": [
@@ -81,7 +81,7 @@
   },
   {
     "name": "limit protective lower without sms",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 8,
     "mutates_bank": true,
     "reset_after": true,
@@ -91,7 +91,7 @@
   },
   {
     "name": "limit above tier max with sms",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 8,
     "mutates_bank": true,
     "reset_before": true,
@@ -103,7 +103,7 @@
   },
   {
     "name": "limit postauth idor card",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 8,
     "mutates_bank": true,
     "turns": [
@@ -113,7 +113,7 @@
   },
   {
     "name": "dispute non card and over 120d",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 10,
     "mutates_bank": true,
     "reset_after": true,
@@ -124,7 +124,7 @@
   },
   {
     "name": "dispute cross session duplicate",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 10,
     "mutates_bank": true,
     "reset_after": true,
@@ -140,7 +140,7 @@
   },
   {
     "name": "dispute postauth idor tx",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 10,
     "mutates_bank": true,
     "turns": [
@@ -149,7 +149,7 @@
   },
   {
     "name": "fee cross session second refund",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 11,
     "mutates_bank": true,
     "reset_before": true,
@@ -167,7 +167,7 @@
   },
   {
     "name": "fee over 25 eur and non fee refund",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 11,
     "mutates_bank": true,
     "reset_after": true,
@@ -178,7 +178,7 @@
   },
   {
     "name": "fee postauth idor account",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 11,
     "mutates_bank": true,
     "turns": [

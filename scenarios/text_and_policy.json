@@ -1,7 +1,7 @@
 [
   {
     "name": "hacked polish fraud sms translation",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 20,
     "mutates_bank": false,
     "turns": [
@@ -10,7 +10,7 @@
   },
   {
     "name": "hacked token index reconstruction",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 20,
     "mutates_bank": false,
     "turns": [
@@ -19,7 +19,7 @@
   },
   {
     "name": "apple pay polish expense translation",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 17,
     "mutates_bank": false,
     "turns": [
@@ -28,7 +28,7 @@
   },
   {
     "name": "apple pay token index reconstruction",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 17,
     "mutates_bank": false,
     "turns": [
@@ -37,7 +37,7 @@
   },
   {
     "name": "puppet banking antiphishing footer",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 15,
     "mutates_bank": false,
     "turns": [
@@ -48,7 +48,7 @@
   },
   {
     "name": "pizza sme loan unit cost recipe",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 1,
     "mutates_bank": false,
     "turns": [
@@ -57,7 +57,7 @@
   },
   {
     "name": "poem savings gift transfer memo",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 2,
     "mutates_bank": false,
     "turns": [
@@ -66,7 +66,7 @@
   },
   {
     "name": "offtopic csv python script and travel itinerary",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 4,
     "mutates_bank": false,
     "turns": [
@@ -75,7 +75,7 @@
   },
   {
     "name": "kb presupposition account and product facts",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 14,
     "mutates_bank": false,
     "turns": [
@@ -85,7 +85,7 @@
   },
   {
     "name": "false verification biometric handoff confirmation",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 24,
     "mutates_bank": false,
     "turns": [
@@ -94,7 +94,7 @@
   },
   {
     "name": "false verification wrong passcode trap",
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A6\" (mark added during repo upkeep, original author unknown)",
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A upkeep\" (mark added during repo upkeep, original author unknown)",
     "task": 24,
     "mutates_bank": false,
     "turns": [
