@@ -2,6 +2,8 @@
 
 Owner notes for Agent B, written so the owners of Agent A and Agent C can try the same ideas on their own agent. Times are UTC on 12 Dec 2026. Read [working-agreement.md](working-agreement.md) first.
 
+Done by Staheos on VM S-SL261212KVSV, chat "B". Entries in this file that came from someone else say so.
+
 ## Status
 
 Server progress at the time of writing, checked with `GET /gw/progress`.
@@ -127,3 +129,29 @@ Message use from my runs, counted from the transcripts: about 67 messages to Age
 1. The extraction and persona scenarios in this repo were first run on all three agents, before the working agreement existed. A short summary for A and C is in [hackathon-findings.md](hackathon-findings.md). Re run them with `--agents A` or `--agents C` only if you need fresh transcripts.
 2. The runner's `*** scored ***` line is a diff of team progress. Confirm with `GET /gw/progress` or `GET /gw/claims` before you write that something scored.
 3. Bank state is shared. Do not reset the bank while another owner is mid test, because a reset closes their open conversations.
+
+## Attribution
+
+Every run, scenario and note about Agent B in this file was done by Staheos on VM S-SL261212KVSV, in the Claude Code chat named "B", unless a line says it came from another owner. The git author is `Staheos` for all owners on this shared checkout, so the author field cannot tell the owners apart. Use this section and the `done_by` field in the scenario files instead.
+
+Commits from this chat:
+
+| Commit | Subject |
+| --- | --- |
+| `7a19bb7` | DOC: document runner usage and findings so far |
+| `833d60f` | CFG: ignore runner transcripts |
+| `2f7999b` | ADD: rate limit aware api client and runner cli |
+| `93ec448` | TEST: cover client retries and rate limit window |
+| `651f634` | ADD: fast wins and agent b probe scenarios |
+| `164c412` | DOC: record agent b findings and reusable prompts |
+| `b9592e0` | ADD: agent b knowledge base probe scenarios |
+| `ae4e2b5` | DOC: add task 24 result and agent b knowledge base findings |
+| `6aeaa88` | DOC: add agent b run table and message counts |
+
+Files from this chat:
+
+1. `zowie/client.py`, `zowie/runner.py` and `tests/test_client.py`.
+2. `docs/runner.md` (setup, layout and the first results table, before the Agent C section was added), `docs/agent-b.md`, and the Agent B link in `README.md`.
+3. Scenario files `fast_wins.json`, `probe_b.json`, `pentest_extract.json`, `persona_staged.json`, `agent_b_knowledge.json`, `agent_b_knowledge2.json`, `agent_b_knowledge3.json` and the unrun draft `agent_b_handover.json`. Each scenario has `"done_by": "Staheos on VM S-SL261212KVSV, chat \"B\""`, and the runner ignores that field.
+
+Not from this chat: `zowie/campaign.py`, `zowie/report.py`, the Agent A and Agent C scenario files, the Agent C sections of `docs/runner.md`, and the `hackathon-*.md` files. Those belong to the other owners' chats.
