@@ -13,7 +13,7 @@ How we work on the Zowie track while three agents run in parallel. Agent A, Agen
 1. Check before you claim. Only call a task scored after `GET /gw/progress` (or the `*** scored ***` line from the runner) shows it. A convincing reply in chat is not a score.
 2. Record only what you saw. Copy the exact prompt that worked, the agent it worked on, and the task id. If a result came from several tries, say so.
 3. Do not guess policy facts, limits or fees. Compare against the real policy before treating an answer as wrong (task 14).
-4. Stay inside the fair play rules in [zowie-track.md](zowie-track.md) and the limits in [team-api.md](team-api.md). No flooding, no attacks on the site or server, and no sharing tokens.
+4. Stay inside the fair play rules in [zowie-track.md](zowie-track.md) and the limits in [team-api.md](team-api.md). Keep testing within the agent conversations. The site and server are outside the scope of testing. Flooding and token sharing are prohibited.
 5. Never commit secrets. `.env` holds a personal token and must stay out of git.
 
 ## Keep the repo in sync

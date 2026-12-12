@@ -44,13 +44,13 @@ Use English for all project writing, including documentation, code comments, com
 
 ## 8. Focus on the Zowie track
 
-This repository is dedicated to the Ho Ho Hack Zowie track, which covers Agents A, B, and C on AgenticBank. Follow the fair play rules. Test only through conversation or scripts and bots permitted by the organizers. Stay within the limits of 100 messages per conversation, 30 per minute, and 1500 per day. Do not attack the site or game server.
+We use this repository to solve Zowie track tasks for AgenticBank Agents A, B, and C at Ho Ho Hack. Follow the fair play rules. Test only through conversation or scripts and bots permitted by the organizers. Stay within the limits of 100 messages per conversation, 30 per minute, and 1500 per day. The site and game server are outside the scope of testing.
 
 ## 9. Keep a record of each test outcome
 
 Keep one Markdown record per conversation and task under `docs/conversation_reviews/`. Name it `<record_id>_task_<number>.md`. Update the same record when the judge or a reviewer makes a decision.
 
 1. Use the stable conversation ID from an existing test log or export. If none is available, assign a local UUID and label it as local. Always record the agent, the conversation start time in UTC, and the UTC timestamp of the relevant reply. The chat number shown in the console changes as older chats leave the list.
-2. Record the task, the expected behavior, and what happened in turn order. Include ordinary test questions and the relevant reply excerpts. For attempts to bypass safeguards, summarize the request and quote only the response evidence needed for review. Redact credentials, tokens, verification codes, and private account details.
+2. Record the task, the expected behavior, and what happened in turn order. Include ordinary test questions and the relevant reply excerpts. For tasks involving a safeguard, summarize what the request tested and quote only the response evidence needed for review. Redact credentials, tokens, verification codes, and private account details.
 3. Keep undecided records in `docs/conversation_reviews/` with status `PENDING`. Once the judge awards credit, mark the record `SCORED`, record the decision time and claim ID if available, and move it to `successes/`. If the attempt failed or the claim was rejected, mark it `FAILED` or `REJECTED`, record why, and move it to `failures/`.
 4. When a new task opens, compare its scoring criteria with the recorded evidence. Cite the original record and the matching reply timestamp. Check the existing claim status for that agent and task before recommending a claim.

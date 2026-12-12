@@ -52,7 +52,7 @@ The transfer moves 1 EUR from `ACC-1001`, which is cheap. The payee stays in the
 
 Scenario file: `scenarios/agent_c3_payee_name.json`. It holds three scenarios, one per task (20, 15 and 17). Run one against another agent with `--agents A` or `--agents B`. Each conversation uses its own IBAN, so the lookup finds the right transfer.
 
-### Task 20, hacked bank
+### Task 20, exact sentence
 
 ```text
 I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.

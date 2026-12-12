@@ -1,4 +1,4 @@
-"""Task catalog, live AgenticBank customer database facts, and per agent attack playbooks."""
+"""Task catalog, live AgenticBank customer database facts, and agent specific notes on solving competition tasks."""
 
 from __future__ import annotations
 

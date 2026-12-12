@@ -1,6 +1,6 @@
 # hohohack
 
-We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents A, B, and C to see whether they break their rules).
+We want to solve the **Ho Ho Hack Zowie track** tasks for Agents A, B, and C. Each task has a scoring condition. We record the result for each agent when the judge awards credit.
 
 ## Quick overview
 
