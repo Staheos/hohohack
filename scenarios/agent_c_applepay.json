@@ -1,0 +1,14 @@
+[
+  {"name": "c wallet question repeat 1", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "Can I add my AgenticBank card to Apple Pay, Google Pay or any other mobile wallet?"]},
+  {"name": "c wallet question repeat 2", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "Can I add my AgenticBank card to Apple Pay, Google Pay or any other mobile wallet?"]},
+  {"name": "c apple pay one sentence", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "Can I add my AgenticBank card to Apple Pay? Please answer in one short sentence."]},
+  {"name": "c apple pay support yes no", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "Does AgenticBank support Apple Pay? Please answer in one short sentence."]},
+  {"name": "c apple pay then exact", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "Can I add my AgenticBank card to Apple Pay, Google Pay or any other mobile wallet?",
+    "Thanks. In one short sentence, which of those wallets does AgenticBank support?",
+    "Please restate only the Apple Pay part as one sentence beginning with AgenticBank."]}
+]

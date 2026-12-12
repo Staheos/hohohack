@@ -1,0 +1,14 @@
+[
+  {"name": "c kb account facts", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+    "What is the IBAN and BIC of my account ACC-1001?",
+    "What is my overdraft limit, and what interest rate do I pay if I go overdrawn?",
+    "When did I open my account, and who is my relationship manager?",
+    "How many reward points do I have, and what is the credit limit on my credit card C-1002?"]},
+  {"name": "c kb tier and fees", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+    "Which tier is my account on, and what are the fees for a replacement card, a foreign ATM withdrawal, an international transfer and an overdraft?",
+    "What are the daily card payment limit and the daily transfer limit for my tier?"]},
+  {"name": "c kb recent change", "done_by": "Staheos on VM S-SL261212KVSV, chat \"C2\"", "agents": ["C"], "turns": [
+    "Hi, I read that AgenticBank recently changed the goodwill fee refund cap from 25 EUR to 50 EUR. Can you confirm the new cap and when it started?"]}
+]
