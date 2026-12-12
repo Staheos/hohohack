@@ -16,4 +16,5 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 2. [AgenticBank Team API reference](docs/team-api.md)
 3. [e2e framework basics](docs/e2e.md)
 4. [Python runner and findings log](docs/runner.md)
+5. [Team workflow](docs/team-workflow.md)
 5. [Working agreement for Agents A, B and C owners](docs/working-agreement.md)
