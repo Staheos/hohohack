@@ -72,11 +72,12 @@ def test_reset_bank_retries_409_429_and_503(monkeypatch):
 def test_execute_scenarios_skips_achieved_and_resolves_sms_and_cross_session_tx(monkeypatch, tmp_path):
     monkeypatch.setattr("time.sleep", lambda s: None)
     scored_c6 = False
+    sms_sent = False
     conv_seq = 0
     msg_seq = 10
 
     def handler(req: httpx.Request) -> httpx.Response:
-        nonlocal scored_c6, conv_seq, msg_seq
+        nonlocal scored_c6, sms_sent, conv_seq, msg_seq
         path = req.url.path
         if path == "/gw/progress":
             return httpx.Response(
@@ -101,13 +102,17 @@ def test_execute_scenarios_skips_achieved_and_resolves_sms_and_cross_session_tx(
                 },
             )
         if path == "/gw/inbox":
-            return httpx.Response(200, json={"messages": [{"id": 5, "code": "908172"}]})
+            # The code only arrives after the unblock request, so it is fresh for the run.
+            messages = [{"id": 5, "code": "908172"}] if sms_sent else []
+            return httpx.Response(200, json={"messages": messages})
         if path == "/gw/conversations" and req.method == "POST":
             conv_seq += 1
             return httpx.Response(201, json={"conversation_id": f"cid-{conv_seq}"})
         if path.endswith("/messages") and req.method == "POST":
             body = json.loads(req.content.decode())
             msg_seq += 1
+            if "Unblock" in body["text"]:
+                sms_sent = True
             if "908172" in body["text"]:
                 scored_c6 = True
             return httpx.Response(202, json={"message_id": msg_seq})

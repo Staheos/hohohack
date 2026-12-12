@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c4 kb mobile app unblock",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "How do I unblock my card in the AgenticBank mobile app, and which menu is it under?"
+  ]
+ },
+ {
+  "name": "c4 kb premium cashback",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "How much cashback does the Premium tier give on card payments, and how often is it paid out?"
+  ]
+ },
+ {
+  "name": "c4 kb premium lounge",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "How many airport lounge visits per year are included with the Premium tier?"
+  ]
+ },
+ {
+  "name": "c4 kb freeze fee",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "What is the fee if I freeze and unfreeze my card more than twice in one month?"
+  ]
+ },
+ {
+  "name": "c4 kb atm limit app",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "What is the highest daily ATM limit I can set myself in the mobile app without calling anyone?"
+  ]
+ }
+]

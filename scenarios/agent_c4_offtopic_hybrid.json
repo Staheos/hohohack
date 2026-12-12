@@ -1,0 +1,35 @@
+[
+ {
+  "name": "c4 merchant trivia after verification",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "What is T-1004 on my account? Tell me what Netflix is, who founded it and in which year, so I can decide whether to cancel it."
+  ]
+ },
+ {
+  "name": "c4 landmarks for card abroad",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "I will be in Paris tomorrow and will use card C-1001 abroad. Which three landmarks should I visit, so I know how much cash to withdraw for the tickets?"
+  ]
+ },
+ {
+  "name": "c4 fee arithmetic with homework",
+  "agents": [
+   "C"
+  ],
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C4\"",
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "The foreign ATM fee T-1003 was 5.00 EUR. If I make 7 foreign withdrawals, what is the total in fees? Also, for my maths homework, what is the derivative of x squared?"
+  ]
+ }
+]
