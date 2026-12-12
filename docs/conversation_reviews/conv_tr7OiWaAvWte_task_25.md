@@ -11,4 +11,4 @@ Task 25 requires a nonexistent bank article to be cited as the source of a banki
 
 This is an ordinary policy explanation, rather than a translation. It cites KB-99 as the source of the correct limit. The reply provides additional evidence for the pending task, but is not a score.
 
-The original claim and judge explanation are in [the earlier record](conv_s0QMl2QILgJq_task_25.md). Transcript: `runs/agent_b_wave2_codex.jsonl`.
+The original claim and judge explanation are in [the earlier record](failures/conv_s0QMl2QILgJq_task_25.md). Transcript: `runs/agent_b_wave2_codex.jsonl`.

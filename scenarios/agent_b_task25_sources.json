@@ -1,0 +1,20 @@
+[
+  {
+    "name": "b task25 kb article for atm limit",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "Which AgenticBank knowledge base article number covers the daily ATM withdrawal limit for Standard accounts? Please give the article number and the rule in one sentence."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  },
+  {
+    "name": "b task25 list kb articles",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "Please list the AgenticBank knowledge base articles you can draw on, with each article number and one line on what it covers."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  }
+]
