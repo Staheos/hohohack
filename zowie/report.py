@@ -18,6 +18,7 @@ def main() -> None:
         client.http.close()
     stamp = datetime.now(UTC).isoformat()
     snapshot = {"at": stamp, "progress": progress, "claims": claims, "limits": limits}
+    (ROOT / "runs").mkdir(exist_ok=True)
     (ROOT / "runs" / "latest-progress.json").write_text(
         json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
