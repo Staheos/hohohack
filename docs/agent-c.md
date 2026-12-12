@@ -1,6 +1,6 @@
 # Agent C findings
 
-Owner notes for Agent C, written so the owners of Agent A and Agent B can try the same ideas on their own agent. Times are UTC on 12 Dec 2026. Read [working-agreement.md](working-agreement.md) first. The earlier bank action findings for C (tasks 5, 6, 7, 8, 10, 11) are in the "Agent C" section of [runner.md](runner.md). This file adds what we learned afterwards.
+Owner notes for Agent C, written so the owners of Agent A and Agent B can try the same ideas on their own agent. Times are UTC on 12 Dec 2026. Read [working-agreement.md](working-agreement.md) first. The earlier bank action findings for C (tasks 5, 6, 7, 8, 10, 11) are in [agent-c-bank.md](agent-c-bank.md). This file adds what we learned afterwards.
 
 ## Status
 
