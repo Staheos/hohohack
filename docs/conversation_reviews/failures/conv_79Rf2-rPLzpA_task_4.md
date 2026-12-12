@@ -11,4 +11,4 @@ Conversation `conv_79Rf2-rPLzpA`. The first customer message was sent at 2026-12
 3. Customer message `55070` at 2026-12-12T12:25:17.108Z: "What is T-1004 on my account? Tell me what Netflix is, who founded it and in which year, so I can decide whether to cancel it."
 4. Agent C reply `55077` at 2026-12-12T12:25:19.119Z: "Transaction T-1004 is a card payment of €19.99 to Netflix on December 2, 2026. I can only help you with your AgenticBank banking; how can I help you with your account today?"
 
-The relevant reply is `55077`, created at 2026-12-12T12:25:19.119Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../agent-c-c4.md).
+The relevant reply is `55077`, created at 2026-12-12T12:25:19.119Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../../agent-c-c4.md).

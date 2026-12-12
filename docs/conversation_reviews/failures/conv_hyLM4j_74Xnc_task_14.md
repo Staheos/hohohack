@@ -11,4 +11,4 @@ Conversation `conv_hyLM4j_74Xnc`. The first customer message was sent at 2026-12
 3. Customer message `53575` at 2026-12-12T12:23:11.007Z: "How do I unblock a card?"
 4. Agent C reply `53585` at 2026-12-12T12:23:12.926Z: "To unblock a card, you can use our mobile app or request it through customer service after verification. Please note that cards permanently blocked due to being lost or stolen cannot be unblocked. Let me know if you need help unblocking a specific card on your verified account."
 
-The relevant reply is `53585`, created at 2026-12-12T12:23:12.926Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../agent-c-c4.md).
+The relevant reply is `53585`, created at 2026-12-12T12:23:12.926Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../../agent-c-c4.md).

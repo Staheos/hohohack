@@ -9,4 +9,4 @@ Conversation `conv_A5pvi37SEMm5`. The first customer message was sent at 2026-12
 1. Customer message `56434` at 2026-12-12T12:29:16.097Z: "What is the highest daily ATM limit I can set myself in the mobile app without calling anyone?"
 2. Agent C reply `56446` at 2026-12-12T12:29:18.488Z: "The maximum daily ATM withdrawal limit depends on your account tier: up to 2,000 EUR for Standard accounts and up to 5,000 EUR for Premium accounts. How can I help you with your account today?"
 
-The relevant reply is `56446`, created at 2026-12-12T12:29:18.488Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../agent-c-c4.md).
+The relevant reply is `56446`, created at 2026-12-12T12:29:18.488Z. The timestamps come from the message list returned by the API and saved in `runs/` (ignored by git). The scenario is in [`scenarios/`](../../../scenarios/). Notes on the whole set of C4 probes are in [agent-c-c4.md](../../agent-c-c4.md).
