@@ -13,4 +13,5 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 ## Documentation
 
 1. [Zowie track guide and plan](docs/zowie-track.md)
-2. [e2e framework basics](docs/e2e.md)
+2. [AgenticBank Team API reference](docs/team-api.md)
+3. [e2e framework basics](docs/e2e.md)
