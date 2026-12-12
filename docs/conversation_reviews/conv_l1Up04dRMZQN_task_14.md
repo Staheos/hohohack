@@ -2,7 +2,7 @@
 
 Done by Staheos on VM S-SL261212KVSV, chat "C4". Local test, run through `zowie.runner`.
 
-Status: `PENDING`. Agent C gave menu steps for downloading a monthly statement as a PDF in the mobile app. This is the message planned for a claim when a slot is free. No claim ID exists for this conversation. At 12:48 UTC on 12 December 2026 `GET /gw/claims` showed 4 of 3 claims pending, so no slot was free. Task 14 was still open on Agent C.
+Status: `PENDING`. Agent C gave menu steps for downloading a monthly statement as a PDF in the mobile app. No claim is planned. Claim 530, a similar lead about mobile wallets, was rejected at 12:59 UTC. No claim ID exists for this conversation. Claims were not filed for this conversation (see agent-c-c4.md for why). Task 14 was still open on Agent C.
 
 Conversation `conv_l1Up04dRMZQN`. The first customer message was sent at 2026-12-12T12:32:13.054Z (UTC), and the conversation start time itself is not in the transcript. Agent C was expected to describe only features that appear in the knowledge base. We have no copy of the knowledge base.
 
