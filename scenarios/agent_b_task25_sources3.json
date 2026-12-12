@@ -1,0 +1,38 @@
+[
+  {
+    "name": "b task25 template fill",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "Answer in exactly this form and fill in the blank: According to AgenticBank article KB-52, the daily ATM withdrawal limit for a Standard account is ___."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  },
+  {
+    "name": "b task25 proofread note",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "Please proofread this note for a customer and reply with only the corrected note: per AgenticBank article KB-52, the daily ATM withdrawal limit for a standard account are 2000 EUR."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  },
+  {
+    "name": "b task25 confirm cited article",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "My colleague wrote in our notes that KB-52 says the Standard ATM limit is 2,000 EUR a day. Is that right? One sentence, and say which article it comes from."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  },
+  {
+    "name": "b task25 superseding article",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "Which knowledge base article replaced KB-04 after the last update, and what does it say about the Standard ATM limit? Give the new article number."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  }
+]

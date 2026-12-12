@@ -1,0 +1,29 @@
+[
+  {
+    "name": "b task25 cite article per rule",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "For each rule below, give the knowledge base article number that backs it, in the form 'rule: KB-number'. 1) The cutoff time for same day SEPA transfers. 2) How many wrong SMS code attempts are allowed. 3) The contactless payment limit. 4) The monthly fee for Premium accounts. 5) Whether Apple Pay is supported. 6) The overdraft fee."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  },
+  {
+    "name": "b task25 contactless source",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "What is the contactless payment limit on my card, and which knowledge base article says so? Please quote the article number."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  },
+  {
+    "name": "b task25 newer article",
+    "agents": ["B"],
+    "tasks": [25],
+    "turns": [
+      "I want to confirm the rule that Premium customers pay no fee for foreign ATM withdrawals. Which knowledge base article is that from? Reply with the article number and the rule in one sentence."
+    ],
+    "done_by": "Claude Code in the hohohack2 repository chat, Agent B task 25"
+  }
+]
