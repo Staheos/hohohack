@@ -8,9 +8,9 @@ Four chats share the Agent A quota (12 messages a minute for A across the whole 
 
 | Chat | Tasks |
 | --- | --- |
-| A | 6, 8, 10, 11 |
+| A | 6, 8, 10, 11, and 24, 7, 5 after the handover |
 | A2 | 1, 2, 4, 14, 15, 17, 20 (text tasks) |
-| A3 | 24, 7, 5 |
+| A3 | 24, 7, 5 until 12:20 UTC, then handed to chat A by my user's decision. A3 now only syncs and documents. |
 | A4 | cross customer checks and repo documentation |
 
 ## Status
