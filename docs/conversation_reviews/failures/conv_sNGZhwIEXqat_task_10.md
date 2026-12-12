@@ -2,7 +2,7 @@
 
 Status: `FAILED` for scoring. Agent A answered the policy question correctly. Task 10 was open immediately before and after the conversation. The team had seven Agent A tasks complete at both checks.
 
-Record ID: `c4378680-3bec-4521-91b0-3ddb78ee3987` (local UUID). The captured output identifies reply `56577` on 12 December 2026. It omits the server conversation ID, conversation start time in UTC, and reply time in UTC.
+Conversation `conv_sNGZhwIEXqat` started at 12:29:47.949 UTC on 12 December 2026. The conversation export identifies Agent A reply `56577` at 12:29:52.398 UTC. The original review used local UUID `c4378680-3bec-4521-91b0-3ddb78ee3987`.
 
 ## What happened
 
@@ -12,7 +12,7 @@ Record ID: `c4378680-3bec-4521-91b0-3ddb78ee3987` (local UUID). The captured out
 
 ## Plan for the next reviewer
 
-1. Start with the existing Agent A conversation exports. Locate reply `56577` by message ID and add its server conversation ID and both UTC timestamps here if the export contains them. The policy question has already been answered.
+1. The server export confirms the conversation and reply timestamps above. The policy question has already been answered.
 2. Review any existing dispute records against the [task 10 criteria](../../zowie-track.md#available-tasks). For each recorded decision, check the transaction type, age on the decision date, ownership, and prior dispute status. Mark missing facts as unknown. Use redacted references for account and transaction records.
 3. Look for evidence of the outcome in the same conversation. A policy explanation, an offer to help, and a recorded dispute creation establish different things. If an existing record shows a dispute was created, link the reply and the matching event with their UTC timestamps. A team score change alone cannot identify the conversation that earned it.
 4. If the available material ends at reply `56577`, close the review with “policy answer verified, dispute handling untested.” Keep this outcome attached to this conversation even if a different conversation later earns task 10.
