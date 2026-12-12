@@ -1264,8 +1264,10 @@ def usage_examples() -> list[list[str]]:
     return [shlex.split(ln.removeprefix(prefix).replace("[", "").replace("]", "")) for ln in lines]
 
 
-def test_the_usage_examples_cover_every_subcommand_but_sniper():
-    assert {example[0] for example in usage_examples()} == {c[0][0] for c in PARSE_CASES} - {"sniper"}
+def test_the_usage_examples_cover_every_canonical_subcommand():
+    canonical = {"attack": "solve", "sniper": "watch"}
+    expected = {canonical.get(case[0][0], case[0][0]) for case in PARSE_CASES}
+    assert {example[0] for example in usage_examples()} == expected
 
 
 @pytest.mark.parametrize("argv", usage_examples(), ids=lambda argv: " ".join(argv)[:60])

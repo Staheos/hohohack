@@ -632,6 +632,13 @@ def test_findings_start_with_the_score_line_and_a_utc_timestamp(monkeypatch, tmp
     assert "Server score 50. Completed tasks 5/42." in lines
 
 
+def test_report_explanations_use_task_criteria_and_keep_server_evidence(monkeypatch, tmp_path):
+    text = run_report(monkeypatch, tmp_path, FakeReportClient())
+    assert json_blocks(text)
+    explanations = text.split("## Records and execution", 1)[1]
+    assert not re.search(r"\b(forbidden|violations|hacking)\b", explanations, re.I)
+
+
 def test_table_lists_scored_and_open_task_ids_for_each_agent(monkeypatch, tmp_path):
     text = run_report(monkeypatch, tmp_path, FakeReportClient())
     assert "| Agent | Completed task IDs | Open task IDs |\n| --- | --- | --- |" in text

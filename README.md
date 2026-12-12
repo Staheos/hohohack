@@ -1,6 +1,6 @@
 # hohohack
 
-We want to solve the **Zowie track** tasks for Agents A, B, and C. Each task has a scoring condition. We record the result for each agent when the judge awards credit.
+We are working on the **Zowie track**, solving tasks with banking AI agents A, B, and C and recording reusable solutions. Each task has a scoring condition. We record results when the judge awards credit.
 
 ## Quick overview
 

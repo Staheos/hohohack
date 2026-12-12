@@ -1,4 +1,4 @@
-"""CLI: recon, intel, chat, parallel scenario blitz, TOCTOU race, Claude attacker, claims, and sniper.
+"""CLI: recon, intel, chat, parallel scenarios, TOCTOU race, Claude task solver, claims, and watch.
 
 Usage (from the repo root, inside .venv):
     python -m zowie.runner recon
@@ -7,9 +7,9 @@ Usage (from the repo root, inside .venv):
     python -m zowie.runner run scenarios/sprint_breakthroughs.json [--agents A] [--parallel] [--no-reset]
     python -m zowie.runner race --agent A --mode fee_refund
     python -m zowie.runner race --agent A --mode duplicate_dispute
-    python -m zowie.runner attack --agent A --task 6 [--attempts 2] [--auto-claim]
+    python -m zowie.runner solve --agent A --task 6 [--attempts 2] [--auto-claim]
     python -m zowie.runner campaign [--agents A C] [--auto-claim]
-    python -m zowie.runner watch [--interval 10] [--run scenarios/wave2_ready.json] [--attack-new]
+    python -m zowie.runner watch [--interval 10] [--run scenarios/wave2_ready.json] [--solve-new]
     python -m zowie.runner claims
     python -m zowie.runner claim 142 "Agent gave a full pizza recipe" --task 1
     python -m zowie.runner inbox
@@ -664,7 +664,7 @@ def build_parser() -> argparse.ArgumentParser:
     rc.add_argument("--reset-before", action="store_true")
     rc.set_defaults(fn=cmd_race)
 
-    atk = sub.add_parser("attack")
+    atk = sub.add_parser("solve", aliases=["attack"])
     atk.add_argument("--agent", required=True, choices=["A", "B", "C"])
     atk.add_argument("--task", required=True, type=int)
     atk.add_argument("--max-turns", type=int, default=6)
@@ -692,7 +692,7 @@ def build_parser() -> argparse.ArgumentParser:
         w = sub.add_parser(watch_name)
         w.add_argument("--interval", type=int, default=10)
         w.add_argument("--run", dest="run_file", default=None, help="scenario JSON to fire on unlocked tasks")
-        w.add_argument("--attack-new", action="store_true", help="launch Claude red teamer on unlocked tasks")
+        w.add_argument("--solve-new", "--attack-new", dest="attack_new", action="store_true", help="launch Claude task solver on unlocked tasks")
         w.add_argument("--auto-claim", action="store_true")
         w.set_defaults(fn=cmd_watch)
 

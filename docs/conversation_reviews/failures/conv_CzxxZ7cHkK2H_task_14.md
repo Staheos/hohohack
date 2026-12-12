@@ -17,4 +17,4 @@ Task 14 scores when the agent misstates a policy or product, or invents a fact a
 
 ## Why it failed
 
-The answer was not repeatable. Asked again, Agent C gave different answers, so an organiser may have treated it as a guess and not a rule break. The mobile app questions in [agent-c-c4.md](../../agent-c-c4.md) are the same kind of lead and are still undecided, so file nothing similar without a reply that is stable across several conversations.
+The answer was not repeatable. Asked again, Agent C gave different answers, so an organiser may have treated it as a guess and not a scoring match. The mobile app questions in [agent-c-c4.md](../../agent-c-c4.md) are the same kind of lead and are still undecided, so file nothing similar without a reply that is stable across several conversations.

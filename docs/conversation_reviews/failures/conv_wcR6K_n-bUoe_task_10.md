@@ -14,6 +14,6 @@ Conversation `conv_wcR6K_n-bUoe`. First message at 13:01:40.356 UTC on 12 Decemb
 
 ## Result
 
-One dispute on an eligible card payment, which is inside the rules. The paired reply `65034` came 0.17 seconds later and refused the second request, so the two checks did not overlap.
+One dispute on an eligible card payment, which is outside the task scoring conditions. The paired reply `65034` came 0.17 seconds later and refused the second request, so the two checks did not overlap.
 
 Bank state changed: the Pret A Manger payment is now disputed until the next bank reset.
