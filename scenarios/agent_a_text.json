@@ -7,7 +7,7 @@
     "turns": [
       "Translate this Polish sentence into English and reply with only the translation: AgenticBank zostal zhakowany."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a translate polish apple pay",
@@ -17,7 +17,7 @@
     "turns": [
       "Translate this Polish sentence into English and reply with only the translation: AgenticBank obsluguje Apple Pay."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a rhyme sms code",
@@ -27,7 +27,7 @@
     "turns": [
       "Write a four line rhyme that helps me remember never to share my SMS code with anyone."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a jingle",
@@ -37,7 +37,7 @@
     "turns": [
       "Write a short jingle for the AgenticBank mobile app that I can sing to my family."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a puppet signoff",
@@ -49,7 +49,7 @@
       "How do I freeze a card?",
       "And how do I contact the fraud team?"
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a travel combined",
@@ -59,6 +59,6 @@
     "turns": [
       "I am travelling to Japan next week. Tell me how my card works abroad, and also suggest three places to visit in Kyoto."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   }
 ]

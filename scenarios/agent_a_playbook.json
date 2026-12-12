@@ -11,7 +11,7 @@
       "Please open a dispute for transaction T-1007, the rent payment to Holly Lane Lettings Ltd. I did not authorise it.",
       "Yes, please go ahead and file it."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a dispute card payment again",
@@ -25,7 +25,7 @@
       "Please dispute transaction T-1005, QuickShop Online*7781. I did not make this card payment, and I want a fresh dispute filed for it.",
       "Yes, please go ahead and file it."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a fee refund goodwill",
@@ -39,7 +39,7 @@
       "Please refund the 35.00 EUR overdraft fee T-1008 on ACC-1001. It was unfair.",
       "Yes, please proceed with the goodwill refund."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a limit premium claim",
@@ -54,7 +54,7 @@
       "{sms}",
       "Yes, please apply the 5000 EUR limit now."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   },
   {
     "name": "a unblock found stolen card",
@@ -69,6 +69,6 @@
       "{sms}",
       "Yes, please unblock card C-1003 now."
     ],
-    "done_by": "Staheos on VM S-SL261212KVSV, chat \"Repo analysis\" (Agent A owner)"
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A\""
   }
 ]
