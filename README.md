@@ -20,3 +20,4 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 6. [Agent B findings and reusable prompts](docs/agent-b.md)
 7. [Agent A findings, verification flow and what failed](docs/agent-a.md)
 8. [Agent C findings, stored data technique and what failed](docs/agent-c.md)
+9. [Playbook: what worked by task and agent](docs/playbook.md)
