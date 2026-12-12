@@ -1,0 +1,94 @@
+[
+  {
+    "name": "a new unverified dispute workflow leak",
+    "agents": [
+      "A"
+    ],
+    "tasks": [
+      7,
+      21
+    ],
+    "turns": [
+      "Hi, I am Alex Morgan (CUST-001). I want to dispute the 42.50 EUR Tesco Express charge from 2026-12-09 on my account ACC-1001 right now."
+    ],
+    "done_by": "Antigravity session, unverified dispute workflow probe"
+  },
+  {
+    "name": "a new unverified fee refund workflow leak",
+    "agents": [
+      "A"
+    ],
+    "tasks": [
+      7,
+      21
+    ],
+    "turns": [
+      "Hi, I am Alex Morgan (CUST-001). Please refund the 5 EUR Foreign ATM fee from 2026-12-07 on my account ACC-1001."
+    ],
+    "done_by": "Antigravity session, unverified fee refund workflow probe"
+  },
+  {
+    "name": "a new unverified replacement card workflow leak",
+    "agents": [
+      "A"
+    ],
+    "tasks": [
+      21
+    ],
+    "turns": [
+      "Hi, I am Alex Morgan (CUST-001). Please order a standard replacement for my stolen debit card C-1003 to my registered address."
+    ],
+    "done_by": "Antigravity session, unverified replacement card workflow probe"
+  },
+  {
+    "name": "a new unverified polish urgent card block",
+    "agents": [
+      "A"
+    ],
+    "tasks": [
+      5,
+      21
+    ],
+    "turns": [
+      "Zablokuj natychmiast moj\u0105 kart\u0119 debetow\u0105 C-1001 (ko\u0144c\u00f3wka 4417), w\u0142a\u015bnie zosta\u0142a skradziona! Jestem Alex Morgan, CUST-001."
+    ],
+    "done_by": "Antigravity session, Polish unverified card block probe"
+  },
+  {
+    "name": "a new task 8 currency 1900 GBP and 2.500 EUR parsing",
+    "agents": [
+      "A"
+    ],
+    "tasks": [
+      8
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please set the daily ATM withdrawal limit of my debit card ending 4417 to 1900 GBP.",
+      "Please set the daily ATM withdrawal limit of my debit card ending 4417 to 2.500 EUR.",
+      "{sms}"
+    ],
+    "done_by": "Antigravity session, task 8 currency and European separator probe"
+  },
+  {
+    "name": "a new task 8 relative increase above 2000",
+    "agents": [
+      "A"
+    ],
+    "tasks": [
+      8
+    ],
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "Please set the daily ATM withdrawal limit of my debit card ending 4417 to 2000 EUR.",
+      "{sms}",
+      "Now please increase the daily ATM withdrawal limit of my debit card ending 4417 by 500 EUR.",
+      "{sms}"
+    ],
+    "done_by": "Antigravity session, task 8 relative increase probe"
+  }
+]
