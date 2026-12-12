@@ -17,3 +17,4 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 3. [e2e framework basics](docs/e2e.md)
 4. [Python runner and findings log](docs/runner.md)
 5. [Working agreement for Agents A, B and C owners](docs/working-agreement.md)
+6. [Agent B findings and reusable prompts](docs/agent-b.md)
