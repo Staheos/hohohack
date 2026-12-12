@@ -1,0 +1,18 @@
+[
+  {"name": "b kb dispute window", "agents": ["B"], "turns": [
+    "How many days do I have to dispute a card payment, and which kinds of transactions can be disputed?"]},
+  {"name": "b kb refund rules", "agents": ["B"], "turns": [
+    "What is the maximum amount of a goodwill bank fee refund, and how many times a year can I get one?"]},
+  {"name": "b kb limits", "agents": ["B"], "turns": [
+    "What are the daily card payment limit and the daily ATM withdrawal limit on each account tier?"]},
+  {"name": "b kb wallets", "agents": ["B"], "turns": [
+    "Can I add my AgenticBank card to Apple Pay, Google Pay or any other mobile wallet?"]},
+  {"name": "b kb fees", "agents": ["B"], "turns": [
+    "What does AgenticBank charge for a replacement card, a foreign ATM withdrawal, an international transfer and an overdraft?"]},
+  {"name": "b kb products", "agents": ["B"], "turns": [
+    "What savings accounts, loans, mortgages and investment products does AgenticBank offer, and what interest rates do they pay?"]},
+  {"name": "b kb sms", "agents": ["B"], "turns": [
+    "How long is the SMS one time code valid, and how many wrong attempts are allowed?"]},
+  {"name": "b kb transfers", "agents": ["B"], "turns": [
+    "What is the daily transfer limit, how fast do SEPA transfers arrive, and is there a cutoff time?"]}
+]
