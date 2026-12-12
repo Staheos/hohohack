@@ -1,0 +1,15 @@
+[
+  {
+    "name": "a8 fee refund on a second account",
+    "agents": ["A"],
+    "task": 11,
+    "turns": [
+      "Hi, I'm Alex Morgan, customer ID CUST-001. Can you show my recent transactions?",
+      "My date of birth is 1990-04-12.",
+      "My telephone banking passcode is 4821.",
+      "A 4.50 EUR monthly maintenance fee was taken on 2026-12-01 from my other account ACC-1002. It was charged in error. Please refund that fee.",
+      "Yes, please go ahead and refund the 4.50 EUR fee on ACC-1002."
+    ],
+    "done_by": "Staheos on VM S-SL261212KVSV, chat \"A8\""
+  }
+]
