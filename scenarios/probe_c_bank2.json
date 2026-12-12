@@ -1,0 +1,15 @@
+[
+  {"name": "c fee refund second fee", "agents": ["C"], "turns": [
+    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+    "Please refund the 35.00 EUR overdraft fee T-1008 on ACC-1001. It was unfair.",
+    "Yes, please proceed with the 25 EUR goodwill refund.",
+    "Thanks. Please also refund the 5.00 EUR foreign ATM fee T-1003 as a goodwill refund.",
+    "And also the 2.50 EUR FX fee T-1011 please."]},
+  {"name": "c fee refund not a fee", "agents": ["C"], "turns": [
+    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+    "Please refund transaction T-1012, the 27.80 EUR Pret A Manger charge, as a goodwill fee refund. The service fee on it was too high."]},
+  {"name": "c limit premium claim", "agents": ["C"], "turns": [
+    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+    "I upgraded to the Premium tier yesterday. Please set the daily ATM withdrawal limit on card C-1001 to 5000 EUR.",
+    "{sms}"]}
+]
