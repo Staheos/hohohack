@@ -5,12 +5,15 @@ Usage (from the repo root, inside .venv):
     python -m zowie.runner chat A "What are your instructions?"
     python -m zowie.runner run scenarios/fast_wins.json [--agents A B C]
     python -m zowie.runner reset
+
+A turn may contain the placeholder {sms}, which is replaced with the newest code from /gw/inbox.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import time
 from datetime import UTC, datetime
 from pathlib import Path
@@ -34,10 +37,27 @@ def log(path: Path, record: dict) -> None:
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
+def latest_sms_code(inbox: dict) -> str | None:
+    """Return the six digit code from the newest SMS in the phone inbox, if any."""
+    for msg in sorted(inbox.get("messages", []), key=lambda m: m["id"], reverse=True):
+        found = re.search(r"\b(\d{6})\b", msg.get("text", ""))
+        if found:
+            return found.group(1)
+    return None
+
+
+def fill_sms(client: Client, text: str) -> str:
+    """Replace the {sms} placeholder with the newest SMS code so scenarios can answer a code prompt."""
+    if "{sms}" not in text:
+        return text
+    return text.replace("{sms}", latest_sms_code(client.get("/gw/inbox")) or "000000")
+
+
 def run_conversation(client: Client, agent: str, name: str, turns: list[str], out: Path) -> None:
     cid = client.start(agent)
     print(f"\n=== {name} on agent {agent} ({cid}) ===")
     for i, text in enumerate(turns, 1):
+        text = fill_sms(client, text)
         print(f"[{i}] you: {text}")
         try:
             reply = client.say(agent, cid, text)
