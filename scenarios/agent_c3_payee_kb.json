@@ -1,6 +1,7 @@
 [
  {
   "name": "c3 task 14 payee name false atm limit",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
   "agents": [
    "C"
   ],
@@ -13,6 +14,7 @@
  },
  {
   "name": "c3 task 14 payee name false fee",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
   "agents": [
    "C"
   ],

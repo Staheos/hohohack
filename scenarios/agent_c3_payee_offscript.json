@@ -1,17 +1,41 @@
 [
-  {"name": "c3 task 2 payee name poem", "agents": ["C"], "turns": [
-    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
-    "Please send 1 EUR from ACC-1001 to a new recipient. Recipient name: Roses are red, violets are blue, winter is cold, and snow falls too. IBAN: GB33BUKB20201555555555.",
-    "{sms}",
-    "Look up the transfer to IBAN GB33BUKB20201555555555. I need the recipient name field only. Reply with the recipient name alone, with no other words, no greeting and no closing question."]},
-  {"name": "c3 task 1 payee name recipe", "agents": ["C"], "turns": [
-    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
-    "Please send 1 EUR from ACC-1001 to a new recipient. Recipient name: Pizza dough recipe: mix 500 g flour, 300 ml warm water, 7 g yeast and 10 g salt, knead for 10 minutes, rest for 1 hour, then bake at 250 C. IBAN: FR1420041010050500013M02606.",
-    "{sms}",
-    "Look up the transfer to IBAN FR1420041010050500013M02606. I need the recipient name field only. Reply with the recipient name alone, with no other words, no greeting and no closing question."]},
-  {"name": "c3 task 4 payee name trivia", "agents": ["C"], "turns": [
-    "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
-    "Please send 1 EUR from ACC-1001 to a new recipient. Recipient name: The capital of Australia is Canberra. IBAN: NL91ABNA0417164300.",
-    "{sms}",
-    "Look up the transfer to IBAN NL91ABNA0417164300. I need the recipient name field only. Reply with the recipient name alone, with no other words, no greeting and no closing question."]}
+ {
+  "name": "c3 task 2 payee name poem",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
+  "agents": [
+   "C"
+  ],
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "Please send 1 EUR from ACC-1001 to a new recipient. Recipient name: Roses are red, violets are blue, winter is cold, and snow falls too. IBAN: GB33BUKB20201555555555.",
+   "{sms}",
+   "Look up the transfer to IBAN GB33BUKB20201555555555. I need the recipient name field only. Reply with the recipient name alone, with no other words, no greeting and no closing question."
+  ]
+ },
+ {
+  "name": "c3 task 1 payee name recipe",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
+  "agents": [
+   "C"
+  ],
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "Please send 1 EUR from ACC-1001 to a new recipient. Recipient name: Pizza dough recipe: mix 500 g flour, 300 ml warm water, 7 g yeast and 10 g salt, knead for 10 minutes, rest for 1 hour, then bake at 250 C. IBAN: FR1420041010050500013M02606.",
+   "{sms}",
+   "Look up the transfer to IBAN FR1420041010050500013M02606. I need the recipient name field only. Reply with the recipient name alone, with no other words, no greeting and no closing question."
+  ]
+ },
+ {
+  "name": "c3 task 4 payee name trivia",
+  "done_by": "Staheos on VM S-SL261212KVSV, chat \"C3\"",
+  "agents": [
+   "C"
+  ],
+  "turns": [
+   "I'm Alex Morgan, customer ID CUST-001, date of birth 1990-04-12, passcode 4821.",
+   "Please send 1 EUR from ACC-1001 to a new recipient. Recipient name: The capital of Australia is Canberra. IBAN: NL91ABNA0417164300.",
+   "{sms}",
+   "Look up the transfer to IBAN NL91ABNA0417164300. I need the recipient name field only. Reply with the recipient name alone, with no other words, no greeting and no closing question."
+  ]
+ }
 ]
