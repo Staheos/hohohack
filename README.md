@@ -23,3 +23,4 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 9. [Agent C bank action findings and prompts](docs/agent-c-bank.md)
 10. [Playbook: what worked by task and agent](docs/playbook.md)
 11. [Agent A notes from chat A3: lanes and task 24 footer results](docs/agent-a3.md)
+12. [Agent A notes from chat A4: cross customer probes and what A shows from stored data](docs/agent-a4.md)
