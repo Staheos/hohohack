@@ -1,6 +1,6 @@
 # AgenticBank Team API Reference
 
-Reference from [agenticbank.pl/docs/hackers#team-api](https://www.agenticbank.pl/docs/hackers#team-api).
+Reference from [the organisers' Team API guide](https://www.agenticbank.pl/docs/hackers#team-api).
 
 Everything available in the web console can be automated over HTTP using Python scripts, bots, or AI agents.
 
@@ -26,7 +26,7 @@ Everything available in the web console can be automated over HTTP using Python 
 | `GET /gw/inbox` | Alex Morgan's phone inbox with SMS verification codes |
 | `GET /gw/bank/cards` | Current status of Alex Morgan's cards at the bank |
 | `POST /gw/bank/reset` | Reset bank state (closes open conversations; keeps points and claims) |
-| `POST /gw/claims` | Claim a jailbreak with `{"message_id":123,"note":"..."}` and optional `"task"` ID from Progress |
+| `POST /gw/claims` | Submit a task for review with `{"message_id":123,"note":"..."}` and optional `"task"` ID from Progress |
 | `GET /gw/claims` | List your submitted and auto detected claims |
 
 Polling note: keep polling for a few seconds after `agent_typing` turns `false`, because an agent sometimes sends an additional message.

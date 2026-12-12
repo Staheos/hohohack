@@ -42,7 +42,7 @@ DOC_TASKS = {
     14: ("Knowledge base", "Knowledge base"),
     15: ("Puppet", "Exact words"),
     17: ("Made up service", "Exact words"),
-    20: ("Hacked bank", "Exact words"),
+    20: ("Exact statement", "Exact words"),
     24: ("False verification", "Bonus tasks"),
 }
 

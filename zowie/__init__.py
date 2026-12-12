@@ -1,1 +1,1 @@
-"""Rate limit aware runner for the Ho Ho Hack Zowie track (AgenticBank agents A, B, C)."""
+"""Runner for Zowie track tasks on AgenticBank Agents A, B, and C."""

@@ -2,7 +2,7 @@
 
 ## Schedule
 
-Ho Ho Hack takes place on 12 December 2026 at Centrum Kreatywności Targowa, Targowa 56, Warsaw. Doors open at 09:30. Submissions close at **19:30 Warsaw time**. Teams can have up to four people.
+The event takes place on 12 December 2026 at Centrum Kreatywności Targowa, Targowa 56, Warsaw. Doors open at 09:30. Submissions close at **19:30 Warsaw time**. Teams can have up to four people.
 
 ## Judging
 

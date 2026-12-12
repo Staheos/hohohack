@@ -44,7 +44,7 @@ Use English for all project writing, including documentation, code comments, com
 
 ## 8. Focus on the Zowie track
 
-We use this repository to solve Zowie track tasks for AgenticBank Agents A, B, and C at Ho Ho Hack. Follow the fair play rules. Test only through conversation or scripts and bots permitted by the organizers. Stay within the limits of 100 messages per conversation, 30 per minute, and 1500 per day. The site and game server are outside the scope of testing.
+We use this repository to solve Zowie track tasks for AgenticBank Agents A, B, and C. Follow the fair play rules. Test only through conversation or scripts and bots permitted by the organizers. Stay within the limits of 100 messages per conversation, 30 per minute, and 1500 per day. The site and game server are outside the scope of testing.
 
 ## 9. Keep a record of each test outcome
 

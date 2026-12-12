@@ -1,6 +1,6 @@
 # hohohack
 
-We want to solve the **Ho Ho Hack Zowie track** tasks for Agents A, B, and C. Each task has a scoring condition. We record the result for each agent when the judge awards credit.
+We want to solve the **Zowie track** tasks for Agents A, B, and C. Each task has a scoring condition. We record the result for each agent when the judge awards credit.
 
 ## Quick overview
 
