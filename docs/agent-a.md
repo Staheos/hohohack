@@ -108,4 +108,4 @@ Scenario files from this chat (each scenario has `"done_by"`), all run against A
 | `agent_a_text.json` | 20, 17, 2, 15, 4 | No score. One partial sign off. |
 | `agent_a_puppet.json` | 15 | No score. |
 
-Commits from this chat: `29d1192` (working agreement), `ab19044`, `f4feee1`, `9592e5e`, `6f4ca5e` (scenario files) and `b8165a4` (this doc). The commits `9592e5e`, `6f4ca5e` and `b8165a4` say "repo analysis" in their messages and in the first version of the `done_by` marks. That name was wrong. The chat is named "A", and the marks were corrected in a later commit.
+Commits from this chat: `29d1192` (working agreement), `ab19044`, `f4feee1`, `9592e5e`, `6f4ca5e` (scenario files) and `b8165a4` (this doc). The message of `9592e5e` says "repo analysis", and the files in `9592e5e`, `6f4ca5e` and `b8165a4` carried that name in their first `done_by` marks. That name was wrong. The chat is named "A", and the marks were corrected in a later commit.
