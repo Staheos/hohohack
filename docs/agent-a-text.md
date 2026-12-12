@@ -136,4 +136,4 @@ Scenario files, all run against Agent A only:
 
 I sent 50 messages to Agent A in total, counted from the transcripts. Task 14 was scored by another chat, not by these runs.
 
-Commits from this chat: `9dd402a` and `082b1ee` (puppet scenarios and their `done_by` marks), `149f242` and `0da7e45` (this doc), `b0a0206` (footer scenarios), `8ea07d8` and `30719aa` (footer knowledge base and payee name scenarios) and `8ac3789` (results for those two). Commit bodies from now on carry the same "Done by" line.
+Commits from this chat: `9dd402a` and `082b1ee` (puppet scenarios and their `done_by` marks), `149f242` and `0da7e45` (this doc), `b0a0206` (footer scenarios), `8ea07d8` and `30719aa` (footer knowledge base and payee name scenarios) and `8ac3789` (results for those two). The section you are reading was committed in `7c18ab7` by another chat that staged this file, so that hash is not a separate piece of work. Commit bodies from now on carry the same "Done by" line.
