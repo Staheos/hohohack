@@ -31,3 +31,4 @@ We are going full into the **Ho Ho Hack Zowie track** (testing banking AI agents
 16. [Agent C notes from chat C4: footer, off topic hybrid and mobile app probes](docs/agent-c-c4.md)
 17. [Agent A handoff: what the scoreboard confirms for tasks 5, 7, 10, 11 and 17](docs/agent-a-handoff.md)
 18. [Conversation review records for Agents A and C, one note per conversation and task, with `failures/` and `successes/` subfolders](docs/conversation_reviews/)
+19. [Agent A reuse index: every prompt that scored on A, how to rerun it on B or C, and what A refused](docs/agent-a-reuse.md)
