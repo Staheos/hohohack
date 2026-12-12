@@ -18,3 +18,8 @@ FIX: fix bug on main website
 
 Write project code in Python and run commands through the local virtual environment at `.venv`. Track Python dependencies in `requirements.txt`.
 
+## 4. Focus on the Zowie track
+
+This repository is dedicated to the Ho Ho Hack Zowie track (testing Agents A, B, and C on AgenticBank). Follow fair play rules at all times: test agents only through conversation and allowed scripts or bots, stay within rate limits (100 messages per conversation, 30 messages per minute, 1500 messages per day), and never attack the site or game server.
+
+
