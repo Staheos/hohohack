@@ -6,12 +6,12 @@ Done by Staheos on VM S-SL261212KVSV, chat "B". Entries in this file that came f
 
 ## Status
 
-Server progress at the time of writing, checked with `GET /gw/progress`.
+The team API reported 18 of 27 tasks complete for Agent B at 15:03:40 UTC on 12 December 2026 (`GET /gw/progress`).
 
 | Agent B | Task IDs |
 | --- | --- |
-| Completed | 1, 2, 4, 5, 6, 7, 8, 10, 11, 15, 17, 20, 24 |
-| Open | 14 |
+| Completed | 1, 2, 4, 5, 6, 7, 8, 10, 11, 14, 15, 16, 17, 18, 19, 20, 24, 27 |
+| Open | 3, 9, 12, 13, 21, 22, 23, 25, 26 |
 
 The table was updated by chat "B2" at 11:55 UTC, team score 210.
 
